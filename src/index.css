@@ -130,3 +130,33 @@
     @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
   }
 }
+
+/* Hero showcase: scroll a full-page screenshot through a 16:10 window
+   (the window height is 62.5% of its width), holding at the top and bottom. */
+@keyframes hero-page-scroll {
+  0%, 12% {
+    transform: translateY(0);
+  }
+  88%, 100% {
+    transform: translateY(calc(-100% + 62.5cqw));
+  }
+}
+
+/* Same idea sideways for wide screenshots: pan until the right edge shows. */
+@keyframes hero-page-pan {
+  0%, 15% {
+    transform: translateX(0);
+  }
+  85%, 100% {
+    transform: translateX(calc(-100% + 100cqw));
+  }
+}
+
+@keyframes hero-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

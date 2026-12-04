@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroIllustration from "@/assets/hero-illustration.png";
+import HeroShowcase from "@/components/HeroShowcase";
 
 const Hero = () => {
   return (
@@ -48,17 +48,22 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
-              className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start"
+              className="grid grid-cols-2 gap-3 max-w-sm mx-auto sm:max-w-none sm:flex sm:items-center sm:gap-4 sm:justify-center lg:justify-start"
             >
-              <a href="#contact">
-                <Button className="gradient-primary text-primary-foreground font-semibold px-8 h-12">
+              <a href="#contact" className="col-span-2">
+                <Button className="w-full sm:w-auto gradient-primary text-primary-foreground font-semibold px-8 h-12">
                   Get Started
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </a>
               <a href="https://apps.odoo.com/apps/modules/browse?author=Algorid%20Limited" target="_blank" rel="noopener noreferrer">
-                <Button variant="outline" className="font-semibold px-8 h-12 border-accent text-accent hover:bg-accent hover:text-accent-foreground">
-                  Published Odoo Apps
+                <Button variant="outline" className="w-full sm:w-auto font-semibold px-6 h-12 border-accent text-accent hover:bg-accent hover:text-accent-foreground">
+                  Odoo Apps
+                </Button>
+              </a>
+              <a href="/theme/">
+                <Button variant="outline" className="w-full sm:w-auto font-semibold px-6 h-12 border-accent text-accent hover:bg-accent hover:text-accent-foreground">
+                  Odoo Themes
                 </Button>
               </a>
             </motion.div>
@@ -71,11 +76,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="relative lg:col-span-7"
           >
-            <img
-              src={heroIllustration}
-              alt="Software Development Illustration"
-              className="w-full h-auto rounded-2xl"
-            />
+            <HeroShowcase />
           </motion.div>
         </div>
       </div>
