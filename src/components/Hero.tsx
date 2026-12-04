@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import HeroShowcase from "@/components/HeroShowcase";
+import HeroIllustration from "@/components/HeroIllustration";
 
 const Hero = () => {
   return (
@@ -69,14 +69,14 @@ const Hero = () => {
             </motion.div>
           </motion.div>
 
-          {/* Right Content - Hero Image */}
+          {/* Right Content - animated illustration */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="relative lg:col-span-7"
           >
-            <HeroShowcase />
+            <HeroIllustration />
           </motion.div>
         </div>
       </div>

@@ -131,32 +131,94 @@
   }
 }
 
-/* Hero showcase: scroll a full-page screenshot through a 16:10 window
-   (the window height is 62.5% of its width), holding at the top and bottom. */
-@keyframes hero-page-scroll {
-  0%, 12% {
-    transform: translateY(0);
-  }
-  88%, 100% {
-    transform: translateY(calc(-100% + 62.5cqw));
-  }
+/* Hero illustration (src/components/HeroIllustration.tsx).
+   Without .hi-animate (reduced motion) every part rests in its finished state. */
+.hero-illustration .hi-type,
+.hero-illustration .hi-signal,
+.hero-illustration .hi-step {
+  opacity: 0;
+}
+.hero-illustration .hi-step-last {
+  opacity: 1;
+}
+.hero-illustration :is(.hi-gear, .hi-node, .hi-tile) {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.hero-illustration .hi-type {
+  transform-box: fill-box;
+  transform-origin: right center;
+}
+.hero-illustration :is(.hi-progress) {
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+.hero-illustration .hi-bar {
+  transform-box: fill-box;
+  transform-origin: center bottom;
 }
 
-/* Same idea sideways for wide screenshots: pan until the right edge shows. */
-@keyframes hero-page-pan {
-  0%, 15% {
-    transform: translateX(0);
-  }
-  85%, 100% {
-    transform: translateX(calc(-100% + 100cqw));
-  }
-}
+.hi-animate .hi-type { animation: hi-type 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+.hi-animate .hi-flow { animation: hi-flow 1.4s linear infinite; }
+.hi-animate .hi-gear-cw { animation: hi-spin 12s linear infinite; }
+.hi-animate .hi-gear-ccw { animation: hi-spin 9s linear infinite reverse; }
+.hi-animate .hi-gear-ccw-slow { animation: hi-spin 8s linear infinite reverse; }
+.hi-animate .hi-float { animation: hi-float 7s ease-in-out infinite; }
+.hi-animate .hi-step { animation: hi-step 6s ease-out infinite both; }
+.hi-animate .hi-progress { animation: hi-progress 6s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+.hi-animate .hi-tile { animation: hi-tile 3s ease-out infinite both; }
+.hi-animate .hi-signal { animation: hi-signal 2.4s linear infinite both; }
+.hi-animate .hi-node { animation: hi-node 2s ease-in-out infinite both; }
+.hi-animate .hi-bar { animation: hi-bar 7s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
+.hi-animate .hi-line { animation: hi-line 7s cubic-bezier(0.22, 1, 0.36, 1) infinite both; }
 
-@keyframes hero-progress {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
+@keyframes hi-type {
+  0% { transform: scaleX(1); opacity: 1; }
+  5% { transform: scaleX(0); opacity: 1; }
+  85% { transform: scaleX(0); opacity: 0; }
+  86% { transform: scaleX(1); opacity: 0; }
+  92%, 100% { transform: scaleX(1); opacity: 1; }
+}
+@keyframes hi-flow {
+  to { stroke-dashoffset: -22; }
+}
+@keyframes hi-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes hi-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes hi-step {
+  0% { opacity: 0; }
+  4%, 30% { opacity: 1; }
+  34%, 100% { opacity: 0; }
+}
+@keyframes hi-progress {
+  0% { transform: scaleX(0.02); }
+  92%, 100% { transform: scaleX(1); }
+}
+@keyframes hi-tile {
+  0%, 40%, 100% { opacity: 0.55; transform: translateY(0); }
+  14% { opacity: 1; transform: translateY(-3px); }
+}
+@keyframes hi-signal {
+  0% { stroke-dasharray: 0.16 1; stroke-dashoffset: 0.16; opacity: 1; }
+  100% { stroke-dasharray: 0.16 1; stroke-dashoffset: -1; opacity: 1; }
+}
+@keyframes hi-node {
+  0%, 100% { transform: scale(1); opacity: 0.75; }
+  50% { transform: scale(1.45); opacity: 1; }
+}
+@keyframes hi-bar {
+  0% { transform: scaleY(0.12); }
+  16%, 86% { transform: scaleY(1); }
+  100% { transform: scaleY(0.12); }
+}
+@keyframes hi-line {
+  0%, 12% { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
+  13% { opacity: 1; }
+  34%, 86% { stroke-dasharray: 1; stroke-dashoffset: 0; opacity: 1; }
+  97% { opacity: 1; }
+  100% { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
 }
