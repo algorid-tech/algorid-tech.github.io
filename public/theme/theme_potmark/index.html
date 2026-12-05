@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="description" content="Live demo of Potmark, an Odoo 20 theme for plant shops and garden centres: a plant-tag hero, plant categories, new plants, opening hours and FAQ."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://algorid.com/theme/theme_potmark/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Algorid"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:title" content="Potmark Theme for Odoo 20 | Live Demo | Algorid"/>
+<meta property="og:description" content="Live demo of Potmark, an Odoo 20 theme for plant shops and garden centres: a plant-tag hero, plant categories, new plants, opening hours and FAQ."/>
+<meta property="og:url" content="https://algorid.com/theme/theme_potmark/"/>
+<meta property="og:image" content="https://algorid.com/theme/theme_potmark/cover.webp"/>
+<meta property="og:image:type" content="image/webp"/>
+<meta property="og:image:width" content="880"/>
+<meta property="og:image:height" content="440"/>
+<meta property="og:image:alt" content="Potmark theme for Odoo 20, homepage preview"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Potmark Theme for Odoo 20 | Live Demo | Algorid"/>
+<meta name="twitter:description" content="Live demo of Potmark, an Odoo 20 theme for plant shops and garden centres: a plant-tag hero, plant categories, new plants, opening hours and FAQ."/>
+<meta name="twitter:image" content="https://algorid.com/theme/theme_potmark/cover.webp"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://algorid.com/theme/theme_potmark/","url":"https://algorid.com/theme/theme_potmark/","name":"Potmark Theme for Odoo 20 | Live Demo | Algorid","description":"Live demo of Potmark, an Odoo 20 theme for plant shops and garden centres: a plant-tag hero, plant categories, new plants, opening hours and FAQ.","inLanguage":"en-US","isPartOf":{"@type":"WebSite","name":"Algorid","url":"https://algorid.com/"},"about":{"@id":"https://algorid.com/theme/theme_potmark/#theme"},"primaryImageOfPage":"https://algorid.com/theme/theme_potmark/cover.webp"},{"@type":"SoftwareApplication","@id":"https://algorid.com/theme/theme_potmark/#theme","name":"Potmark Theme for Odoo 20","applicationCategory":"BusinessApplication","applicationSubCategory":"Odoo website theme","operatingSystem":"Odoo 20 (Community and Enterprise)","description":"Odoo 20 website theme for plant shops and garden centres.","image":"https://algorid.com/theme/theme_potmark/cover.webp","url":"https://algorid.com/theme/theme_potmark/","author":{"@type":"Organization","name":"Algorid Limited","url":"https://algorid.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Algorid","item":"https://algorid.com/"},{"@type":"ListItem","position":2,"name":"Odoo themes","item":"https://algorid.com/theme/"},{"@type":"ListItem","position":3,"name":"Potmark theme","item":"https://algorid.com/theme/theme_potmark/"}]}]}</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<style>/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz_5SSPQuCQF3t8uOwiUL-taUTtap9DWyYpchFP.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz_5SSPQuCQF3t8uOwiUL-taUTtap9DWygpcg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz_5SSPQuCQF3t8uOwiUL-taUTtap9DWyYpchFP.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz_5SSPQuCQF3t8uOwiUL-taUTtap9DWygpcg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<title>Potmark Theme for Odoo 20 | Live Demo | Algorid</title>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link rel="preload" as="image" href="assets/potmark_greenhouse.webp" fetchpriority="high"/>
+<link href="assets/theme.css" rel="stylesheet"/>
+</head>
+<body class="o_id_2373 o_website_url_home">
+        
+
+
+
+
+
+        <div id="wrapwrap" class="homepage   ">
+            <a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
+                <header id="top" data-anchor="true" data-name="Header" data-extra-items-toggle-aria-label="Extra items button" class="   o_header_standard" style=" ">
+    <span id="o_fake_header_disclaimer"></span>
+    <nav data-name="Navbar" aria-label="Main" class="navbar navbar-expand-lg navbar-light o_colored_level o_cc d-none d-lg-block ">
+        
+
+            <div id="o_main_nav" class="o_main_nav container">
+                
+    <a data-name="Navbar Logo" href="./" class="navbar-brand logo me-4">
+            
+            <span role="img" aria-label="Logo of Potmark" title="Potmark"><img src="assets/website_logo.svg" class="img img-fluid" width="95" height="40" alt="Potmark" loading="lazy"/></span>
+        </a>
+    
+                
+    <ul role="menu" id="top_menu" class="nav navbar-nav top_menu o_menu_loading  me-auto ">
+        
+                    
+
+    <li role="presentation" class="nav-item ">
+        <a role="menuitem" href="./" class="nav-link active">
+            <span>Home</span>
+        </a>
+    </li>
+
+    <li role="presentation" class="nav-item ">
+        <a role="menuitem" href="shop.html" class="nav-link ">
+            <span>Shop</span>
+        </a>
+    </li>
+                
+    </ul>
+                
+                <ul class="navbar-nav align-items-center gap-2 flex-shrink-0 justify-content-end ps-3">
+                    
+        <li class=" divider d-none"></li> 
+        <li class="o_wsale_my_cart  ">
+            <a href="#" aria-label="eCommerce cart" class="o_navlink_background btn position-relative rounded-circle p-1 text-center text-reset">
+                <div class="">
+                    <i class="oi oi-stack" data-icon="shopping_cart"></i>
+                    <sup class="my_cart_quantity badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+                </div>
+            </a>
+        </li>
+        <li class="o_wsale_my_wish d-none  o_wsale_my_wish_hide_empty">
+            <a href="#" class="o_navlink_background btn position-relative rounded-circle p-1 text-center text-reset">
+                <div class="">
+                    <i class="oi oi-1x oi-filled oi-stack" data-icon="favorite"></i>
+                    <sup class="my_wish_quantity o_animate_blink badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+                </div>
+            </a>
+        </li>
+        <li class="">
+    
+        <form method="get" class="o_searchbar_form s_searchbar_input o_header_searchbar o_no_save " action="#" data-snippet="s_searchbar_input">
+            <a role="button" title="Search" href="#" class="o_search_btn o_navlink_background rounded-circle p-1 lh-1 text-reset btn o_not_editable">
+                <i class="oi-stack lh-lg oi" data-icon="search" role="img"></i>
+            </a>
+            <div role="search" class=" o_search_input_group input-group d-none" data-force-modal-trigger="True">
+        <input type="search" name="search" class="border-0 bg-light search-query form-control oe_search_box" placeholder="Search..." data-search-type="all" data-limit="30" data-order-by="name asc"/>
+        <button type="submit" aria-label="Search" title="Search" class=" btn btn-light oe_search_button">
+            <span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" style="--spinner-border-width: 0.1em;" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </span>
+            <small class="o_search_found_results d-none">
+                <span class="o_search_count">0</span> result(s)
+            </small>
+            <i data-icon="search" class=" oi"></i>
+        </button>
+    </div>
+
+            <input name="order" type="hidden" class="o_search_order_by oe_unremovable" value="name asc"/>
+            
+        </form>
+        </li>
+                    
+        <li class="">
+                <div data-name="Text" class="s_text_block ">
+                    <a href="tel:+1 555-555-5556" class="nav-link o_nav-link_secondary p-2">
+                        <i class="oi oi-1x oi-fw oi-filled me-1" data-icon="phone"></i>
+                        <span class="o_force_ltr"><small>+1 555-555-5556</small></span>
+                    </a>
+                </div>
+        </li>
+                    
+                    
+                    
+            <li class=" o_no_autohide_item">
+                <a href="#" class="o_nav_link_btn nav-link border px-3">Sign in</a>
+            </li>
+                    
+                    
+                </ul>
+            </div>
+        
+    </nav>
+
+    <nav data-name="Navbar" aria-label="Mobile" class="navbar  navbar-light o_colored_level o_cc o_header_mobile d-block d-lg-none ">
+        
+
+        <div class="o_main_nav container flex-wrap justify-content-between">
+            <div class="d-flex flex-grow-1">
+                
+    <a data-name="Navbar Logo" href="./" class="navbar-brand logo ">
+            
+            <span role="img" aria-label="Logo of Potmark" title="Potmark"><img src="assets/website_logo.svg" class="img img-fluid" width="95" height="40" alt="Potmark" loading="lazy"/></span>
+        </a>
+    
+                <ul class="o_header_mobile_buttons_wrap navbar-nav d-flex flex-row align-items-center gap-2 mb-0 ms-auto">
+        <li class=" divider d-none"></li> 
+        <li class="o_wsale_my_cart  ">
+            <a href="#" aria-label="eCommerce cart" class="o_navlink_background_hover btn position-relative rounded-circle border-0 p-1 text-reset">
+                <div class="">
+                    <i class="oi oi-stack" data-icon="shopping_cart"></i>
+                    <sup class="my_cart_quantity badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+                </div>
+            </a>
+        </li>
+        <li class="o_wsale_my_wish d-none  o_wsale_my_wish_hide_empty">
+            <a href="#" class="o_navlink_background_hover btn position-relative rounded-circle border-0 p-1 text-reset">
+                <div class="">
+                    <i class="oi oi-1x oi-filled oi-stack" data-icon="favorite"></i>
+                    <sup class="my_wish_quantity o_animate_blink badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 d-none">0</sup>
+                </div>
+            </a>
+        </li></ul>
+            </div>
+            <button class="nav-link btn p-2 o_not_editable" type="button" data-bs-toggle="offcanvas" data-bs-target="#top_menu_collapse_mobile" aria-controls="top_menu_collapse_mobile" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="top_menu_collapse_mobile" class="offcanvas offcanvas-end o_navbar_mobile">
+                <div class="offcanvas-header justify-content-end o_not_editable">
+                    <button type="button" class="nav-link btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body d-flex flex-column justify-content-between h-100 w-100 pt-0">
+                    <ul class="navbar-nav">
+                        
+        <li class="">
+    
+        <form method="get" class="o_searchbar_form s_searchbar_input o_header_searchbar o_no_save mt-1" action="#" data-snippet="s_searchbar_input">
+            <div role="search" class="mb-3 o_search_input_group input-group " data-force-modal-trigger="True">
+        <input type="search" name="search" class="border-0 rounded-start-pill text-bg-light ps-3 search-query form-control oe_search_box" placeholder="Search..." data-search-type="all" data-limit="30" data-order-by="name asc"/>
+        <button type="submit" aria-label="Search" title="Search" class="rounded-end-pill bg-o-color-3 pe-3 btn btn-light oe_search_button">
+            <span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" style="--spinner-border-width: 0.1em;" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </span>
+            <small class="o_search_found_results d-none">
+                <span class="o_search_count">0</span> result(s)
+            </small>
+            <i data-icon="search" class=" oi"></i>
+        </button>
+    </div>
+
+            <input name="order" type="hidden" class="o_search_order_by oe_unremovable" value="name asc"/>
+            
+        </form>
+        </li>
+                        
+                        <li>
+    <ul role="menu" class="nav navbar-nav top_menu  o_mega_menu_is_offcanvas mx-n3  ">
+        
+                                
+
+    <li role="presentation" class="nav-item border-top  px-0">
+        <a role="menuitem" href="./" class="nav-link p-3 text-wrap active">
+            <span>Home</span>
+        </a>
+    </li>
+
+    <li role="presentation" class="nav-item border-top border-bottom px-0">
+        <a role="menuitem" href="shop.html" class="nav-link p-3 text-wrap ">
+            <span>Shop</span>
+        </a>
+    </li>
+                            
+    </ul>
+                        </li>
+                        
+        <li class="">
+                <div data-name="Text" class="s_text_block mt-2">
+                    <a href="tel:+1 555-555-5556" class="nav-link o_nav-link_secondary p-2">
+                        <i class="oi oi-1x oi-fw oi-filled me-1" data-icon="phone"></i>
+                        <span class="o_force_ltr"><small>+1 555-555-5556</small></span>
+                    </a>
+                </div>
+        </li>
+                        
+                    </ul>
+                    <ul class="navbar-nav gap-2 mt-3 w-100">
+                        
+                        
+            <li class=" o_no_autohide_item">
+                <a href="#" class="nav-link o_nav_link_btn w-100 border text-center">Sign in</a>
+            </li>
+                        
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+    
+    </nav>
+    </header>
+                <main class="">
+                    
+        <div id="wrap" class="oe_structure"><section class="s_cover o_cc o_cc5 o_potmark_cover pt0 pb0" data-snippet="s_cover">
+        <div class="s_allow_columns container-fluid">
+            <div class="row g-0 align-items-stretch">
+            <div class="col-lg-5 o_potmark_tag_col">
+                <div class="o_potmark_tag_wrap">
+                    <div class="o_potmark_tag">
+                        <h1 class="o_potmark_tag_name">Plants that will like it here</h1>
+                        <p class="o_potmark_latin">Houseplants, shrubs, bedding and everything to grow them</p>
+                        <p class="lead">Order online for delivery or collection, or come in and walk the benches.</p>
+                        <p class="o_potmark_field_label">Where will it live?</p>
+                        <div class="o_potmark_care">
+                            <a href="shop.html" class="o_potmark_care_item">
+                                <span class="o_potmark_care_icon"><i class="oi" data-icon="light_mode" role="presentation"></i></span>
+                                <span class="o_potmark_care_label">Bright window</span>
+                            </a>
+                            <a href="shop.html" class="o_potmark_care_item">
+                                <span class="o_potmark_care_icon"><i class="oi" data-icon="cloud" role="presentation"></i></span>
+                                <span class="o_potmark_care_label">Shady corner</span>
+                            </a>
+                            <a href="shop.html" class="o_potmark_care_item">
+                                <span class="o_potmark_care_icon"><i class="oi" data-icon="pets" role="presentation"></i></span>
+                                <span class="o_potmark_care_label">Pet-friendly</span>
+                            </a>
+                            <a href="shop.html" class="o_potmark_care_item">
+                                <span class="o_potmark_care_icon"><i class="oi" data-icon="park" role="presentation"></i></span>
+                                <span class="o_potmark_care_label">Outdoors</span>
+                            </a>
+                        </div>
+                        <p class="o_potmark_actions">
+                            <a href="#" class="btn btn-lg btn-link o_potmark_visit o_translate_inline">Plan a visit</a>
+                            <a href="shop.html" class="btn btn-lg btn-primary o_potmark_sticker o_translate_inline">Shop plants</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7 o_potmark_photo_col">
+                <img src="assets/potmark_greenhouse.webp" class="img o_potmark_photo" fetchpriority="high" width="1200" height="1800" alt="A greenhouse aisle with potted plants and ferns on metal benches under a glass roof" loading="eager"/>
+            </div>
+        </div>
+    </div>
+    </section>
+<section class="s_dynamic_snippet_category_list oe_website_sale s_dynamic_category_clickable_items s_dynamic_snippet_category s_dynamic_category_no_arrows s_dynamic pt64 pb64 s_product_public_category_clickable_items o_colored_level o_cc o_cc5" data-snippet="s_dynamic_snippet_category_list" data-name="Category List" data-columns="4" data-rounded="0" data-gap="3" data-size="medium" data-alignment="center" aria-labelledby="demo-categories-title">
+<div class="s_dynamic_snippet_container container">
+<div class="row s_nb_column_fixed">
+<div class="d-flex flex-column s_dynamic_snippet_title mb-lg-0 pb-3 pb-md-0">
+<div class="w-lg-50">
+<h2 class="h3" id="demo-categories-title">Find plants for your space</h2>
+<p class="lead">Houseplants, outdoor plants, pots and everything to grow them.</p>
+</div>
+<div><a class="btn btn-secondary" href="shop.html">See All <i class="oi ms-2" data-icon="east" role="presentation"></i></a></div>
+</div>
+<div class="s_dynamic_snippet_content col">
+<div class="dynamic_snippet_template"><div class="o_category_container d-grid gap-3 rounded-0" style="--DynamicCategory-columns: 4; grid-auto-rows: minmax(15vh, auto);">
+<div class="s_dynamic_category_item position-relative bg-black overflow-hidden opacity-trigger-hover" role="article" aria-label="Houseplants" style="grid-row: span 2; grid-column: span 1">
+<div class="overflow-hidden"><img class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/tile_01.webp" alt="Snake plant in a white pot beside a bed in a bright bedroom" width="720" height="720" loading="lazy" decoding="async"/></div>
+<div class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))">
+<span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+<h3 class="h4 mb-0">Houseplants</h3>
+<a class="s_dynamic_category_button btn btn-primary align-self-start stretched-link h-0 p-0 opacity-0" href="shop.html">Shop houseplants</a>
+<p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3" aria-hidden="true"><i class="oi oi-lg" data-icon="east"></i></p>
+</div>
+</div>
+<div class="s_dynamic_category_item position-relative bg-black overflow-hidden opacity-trigger-hover" role="article" aria-label="Succulents &amp; cacti" style="grid-row: span 2; grid-column: span 1">
+<div class="overflow-hidden"><img class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/tile_02.webp" alt="Rows of succulents in terracotta pots on a wooden bench" width="720" height="720" loading="lazy" decoding="async"/></div>
+<div class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))">
+<span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+<h3 class="h4 mb-0">Succulents &amp; cacti</h3>
+<a class="s_dynamic_category_button btn btn-primary align-self-start stretched-link h-0 p-0 opacity-0" href="shop.html">Shop succulents &amp; cacti</a>
+<p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3" aria-hidden="true"><i class="oi oi-lg" data-icon="east"></i></p>
+</div>
+</div>
+<div class="s_dynamic_category_item position-relative bg-black overflow-hidden opacity-trigger-hover" role="article" aria-label="Outdoor plants" style="grid-row: span 2; grid-column: span 1">
+<div class="overflow-hidden"><img class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/tile_03.webp" alt="Bicycle basket full of potted plants in a garden" width="720" height="720" loading="lazy" decoding="async"/></div>
+<div class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))">
+<span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+<h3 class="h4 mb-0">Outdoor plants</h3>
+<a class="s_dynamic_category_button btn btn-primary align-self-start stretched-link h-0 p-0 opacity-0" href="shop.html">Shop outdoor plants</a>
+<p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3" aria-hidden="true"><i class="oi oi-lg" data-icon="east"></i></p>
+</div>
+</div>
+<div class="s_dynamic_category_item position-relative bg-black overflow-hidden opacity-trigger-hover" role="article" aria-label="Pots &amp; planters" style="grid-row: span 2; grid-column: span 1">
+<div class="overflow-hidden"><img class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/tile_04.webp" alt="Stacks of terracotta pots on wooden shelves" width="720" height="720" loading="lazy" decoding="async"/></div>
+<div class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))">
+<span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+<h3 class="h4 mb-0">Pots &amp; planters</h3>
+<a class="s_dynamic_category_button btn btn-primary align-self-start stretched-link h-0 p-0 opacity-0" href="shop.html">Shop pots &amp; planters</a>
+<p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3" aria-hidden="true"><i class="oi oi-lg" data-icon="east"></i></p>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+<section class="s_dynamic_snippet_products_grid oe_website_sale o_dynamic_carousel_snippet s_dynamic_snippet_products o_carousel_multi_items o_wsale_products_opt_layout_catalog o_wsale_products_opt_name_color_regular o_wsale_products_opt_rounded_2 o_wsale_products_opt_thumb_cover o_wsale_products_opt_img_hover_zoom_out_light o_wsale_products_opt_has_cta o_wsale_products_opt_actions_onhover o_wsale_products_opt_has_wishlist o_wsale_products_opt_wishlist_fixed o_wsale_products_opt_actions_subtle o_wsale_products_opt_cc1 s_dynamic pt64 pb64 s_product_product_products_item o_colored_level o_wsale_products_opt_design_cards" data-snippet="s_dynamic_snippet_products_grid" data-name="Products" data-grid-columns="4" data-mobile-columns="2" aria-labelledby="demo-products-title">
+<div class="s_dynamic_snippet_container container">
+<div class="row s_nb_column_fixed">
+<div class="d-flex flex-column justify-content-between s_dynamic_snippet_title mb-lg-0 pb-3 pb-md-0 s_dynamic_snippet_title_aside col-lg-3 flex-lg-column justify-content-lg-start">
+<div>
+<h2 class="h3" id="demo-products-title">New on the benches</h2>
+<p class="lead">The latest plants and supplies added to the shop.</p>
+</div>
+<div><a class="btn btn-secondary" href="shop.html">Shop all</a></div>
+</div>
+<div class="s_dynamic_snippet_content col">
+<div class="dynamic_snippet_template"><div class="s_dynamic_snippet_grid_container py-3" data-grid-columns="4" data-mobile-columns="2">
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Snake plant &#x27;Laurentii&#x27;">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Snake plant &#x27;Laurentii&#x27;">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_01.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Young snake plant with upright striped leaves in a brown nursery pot" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #161614; background-color:#FFD21F">New!</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Snake plant &#x27;Laurentii&#x27;</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Sansevieria in a 12 cm nursery pot, happy in low light</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">14.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Snake plant &#x27;Laurentii&#x27; to cart" aria-label="Add Snake plant &#x27;Laurentii&#x27; to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Snake plant &#x27;Laurentii&#x27; to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Heartleaf philodendron">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Heartleaf philodendron">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_02.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Heartleaf philodendron trailing from a woven basket" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Heartleaf philodendron</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Trailing stems in a woven basket, bright indirect light</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">26.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Heartleaf philodendron to cart" aria-label="Add Heartleaf philodendron to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Heartleaf philodendron to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Monstera deliciosa">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Monstera deliciosa">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_03.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Monstera with large split leaves among potted houseplants in a living room corner" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Monstera deliciosa</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Swiss cheese plant, about 70 cm tall, 21 cm pot</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">58.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Monstera deliciosa to cart" aria-label="Add Monstera deliciosa to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Monstera deliciosa to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Zebra haworthia">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Zebra haworthia">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_04.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Zebra haworthia with white-striped spiky leaves in a round black pot on a wooden table" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Zebra haworthia</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Haworthia fasciata in a matt black ceramic pot</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">18.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Zebra haworthia to cart" aria-label="Add Zebra haworthia to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Zebra haworthia to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Echeveria tray">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Echeveria tray">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_05.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Blue-green echeveria rosettes packed close together, seen from above" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #161614; background-color:#2E9D46">In season</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Echeveria tray</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Twelve rosette succulents in 6 cm pots</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">26.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Echeveria tray to cart" aria-label="Add Echeveria tray to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Echeveria tray to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Windowsill tree pair">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Windowsill tree pair">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_06.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Two small standard-trained trees in white lace-print pots on a bright windowsill" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Windowsill tree pair</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Two small standard trees in white lace-print pots</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">32.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Windowsill tree pair to cart" aria-label="Add Windowsill tree pair to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Windowsill tree pair to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Winter pansies">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Winter pansies">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_07.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Yellow pansies planted inside an orange painted tyre hung on a brick wall" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #FFD21F; background-color:#161614">Sale</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Winter pansies</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Yellow pansies for borders and planters, tray of six</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">8.50</span></span> <del aria-label="Original price" class="text-muted me-1 mb-0" style="white-space: nowrap;"><small>$&nbsp;<span class="oe_currency_value">10.00</span></small></del></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Winter pansies to cart" aria-label="Add Winter pansies to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Winter pansies to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+<div role="article" class="oe_product_cart o_carousel_product_card d-flex" aria-label="Echeveria in concrete">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a href="shop.html" class="oe_product_image_link position-relative" title="Echeveria in concrete">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/product_08.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Green rosette succulent in a grey concrete pot against a white wall" width="720" height="720" loading="lazy" decoding="async"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="shop.html"><span>Echeveria in concrete</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">One rosette succulent in a grey concrete pot</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$&nbsp;<span class="oe_currency_value">19.00</span></span></div>
+<div class="oe_website_sale o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button type="button" name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add Echeveria in concrete to cart" aria-label="Add Echeveria in concrete to cart"><i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button type="button" class="btn o_add_wishlist" title="Add to wishlist" aria-label="Add Echeveria in concrete to wishlist"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span></button>
+</div>
+</div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</section><section class="s_hours_and_place o_cc o_cc1 pt80 pb80 o_potmark_visit_block" data-snippet="s_hours_and_place">
+        <div class="container">
+            <h2>Come and walk the benches</h2>
+    <p><br/></p>
+            <div class="row s_nb_column_fixed">
+                <div class="o_colored_level o_cc o_cc2 col-lg-3 pt24 pb24 o_potmark_shop_tag">
+                    <h3 class="h5-fs">Opening hours</h3>
+    <p><br/></p>
+                    <p class="o_small-fs"><u>Monday</u><br/>8.00am-6.00pm</p>
+                    <p class="o_small-fs"><u>Tuesday</u><br/>8.00am-6.00pm</p>
+                    <p class="o_small-fs"><u>Wednesday</u><br/>8.00am-12.00pm</p>
+                    <p class="o_small-fs"><u>Thursday</u><br/>8.00am-6.00pm</p>
+                    <p><a class="btn btn-primary" href="#">Get directions</a></p>
+                </div>
+                <div class="col-lg-9">
+    <section class="s_map rounded-3" data-map-type="m" data-map-zoom="12" data-vxml="001" style="--GoogleMap-height: 432px" data-map-address="8000 Marina Blvd, Suite 300 Brisbane California (US) United States" data-snippet="s_map" data-name="Map">
+        <div class="map_container">
+            <div class="css_non_editable_mode_hidden">
+                <div class="missing_option_warning alert alert-info rounded-0 fade show d-none d-print-none">
+                    An address must be specified for a map to be embedded
+                </div>
+            </div>
+            <iframe loading="lazy" title="Map showing the shop location" referrerpolicy="no-referrer-when-downgrade" class="s_map_embedded o_not_editable" src="https://maps.google.com/maps?q=250%20Executive%20Park%20Blvd%2C%20Suite%203400%20San%20Francisco%20California%20(US)%20United%20States&amp;t=m&amp;z=12&amp;ie=UTF8&amp;iwloc=&amp;output=embed" width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" aria-label="Map"></iframe>
+            <div class="s_map_color_filter"></div>
+        </div>
+    </section>
+                
+                </div>
+            </div>
+        </div>
+    </section><section class="s_faq_collapse pt80 pb80" data-vcss="001" data-snippet="s_faq_collapse">
+        <div class="container">
+            <div class="row align-items-start s_nb_column_fixed">
+                <div class="col-lg-4 pt16">
+                    <h2 class="h3-fs">Growing notes</h2>
+    <p class="lead">Collection, delivery and plant care, answered before you order or visit.</p>
+    </div>
+                <div class="col-lg-7 offset-lg-1 s_col_no_bgcolor" data-name="Accordion Box">
+    <div data-name="Accordion" class="s_accordion">
+        <div id="myCollapse" class="accordion-flush accordion">
+            <div class="accordion-item position-relative z-1" data-name="Accordion Item">
+                <button type="button" class="accordion-header accordion-button justify-content-between gap-2 bg-transparent h6-fs fw-bold text-decoration-none text-reset transition-none" data-bs-toggle="collapse" aria-expanded="true" id="accordion-button510850_1" data-bs-target="#myCollapseTab510850_1" aria-controls="myCollapseTab510850_1"><span class="flex-grow-1">Can I order online and collect in store?</span>
+    </button>
+                <div class="accordion-collapse collapse show" data-bs-parent="#myCollapse" role="region" id="myCollapseTab510850_1" aria-labelledby="accordion-button510850_1">
+                    <div class="accordion-body">
+            <p>Explain how click and collect works: when an order is ready, where to pick it up and how long you hold it.</p>
+        </div>
+    </div>
+            </div>
+            <div class="accordion-item position-relative z-1" data-name="Accordion Item">
+                <button type="button" class="accordion-header accordion-button collapsed justify-content-between gap-2 bg-transparent h6-fs fw-bold text-decoration-none text-reset transition-none" data-bs-toggle="collapse" aria-expanded="false" id="accordion-button510850_2" data-bs-target="#myCollapseTab510850_2" aria-controls="myCollapseTab510850_2"><span class="flex-grow-1">How are plants delivered?</span>
+    </button>
+                <div class="accordion-collapse collapse" data-bs-parent="#myCollapse" role="region" id="myCollapseTab510850_2" aria-labelledby="accordion-button510850_2">
+                    <div class="accordion-body">
+            <p>Describe how you pack plants, which areas you deliver to, and what happens with large or heavy items.</p>
+        </div>
+    </div>
+            </div>
+            <div class="accordion-item position-relative z-1" data-name="Accordion Item">
+                <button type="button" class="accordion-header accordion-button collapsed justify-content-between gap-2 bg-transparent h6-fs fw-bold text-decoration-none text-reset transition-none" data-bs-toggle="collapse" aria-expanded="false" id="accordion-button510850_3" data-bs-target="#myCollapseTab510850_3" aria-controls="myCollapseTab510850_3"><span class="flex-grow-1">What if a plant struggles after I bring it home?</span>
+    </button>
+                <div class="accordion-collapse collapse" data-bs-parent="#myCollapse" role="region" id="myCollapseTab510850_3" aria-labelledby="accordion-button510850_3">
+                    <div class="accordion-body">
+            <p>Share your care advice and your policy for plants that arrive damaged or do not settle in.</p>
+        </div>
+    </div>
+            </div>
+        </div>
+    </div>
+                </div>
+            </div>
+        </div>
+    </section><section class="s_call_to_action o_cc o_potmark_sticker_block o_cc4 pt80 pb80" data-snippet="s_call_to_action">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-9">
+                    <h2 class="display-5">Not sure what will grow there?</h2>
+    <p class="lead">Send us a photo of the spot, tell us how much light it gets, and we will suggest a few plants.</p>
+    </div>
+                <div class="col-lg-3">
+                    <p class="text-lg-end">
+            <a href="#" class="btn btn-primary btn-lg o_translate_inline">Ask the nursery</a>
+        </p>
+    </div>
+            </div>
+        </div>
+    </section></div>
+    
+        
+                </main>
+                <footer id="bottom" data-anchor="true" data-name="Footer" class="o_footer o_colored_level o_cc ">
+                    <div id="footer" class="oe_structure oe_structure_solo border text-break" style="--box-border-left-width: 0px; --box-border-right-width: 0px;">
+            <section class="s_text_block pt40 pb16" data-snippet="s_text_block" data-name="Container">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-2 pt24 pb24">
+                            <h5>Useful Links</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="./">Home</a></li>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Products</a></li>
+                                <li><a href="#">Services</a></li>
+                                <li><a href="#">Legal</a></li>
+                                <li>
+                                    <a href="#">Privacy Policy</a>
+                                </li>
+                                <li><a href="#">Contact us</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-5 pt24 pb24">
+            <h5>Our garden centre</h5>
+            <p>Houseplants, outdoor plants, pots, compost and tools. Shop online, or come in and ask us what will grow in your spot.</p>
+        </div>
+    <div class="col-lg-4 offset-lg-1 pt24 pb24">
+                            <h5>Connect with us</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="oi oi-filled oi-fw me-2" data-icon="chat_bubble"></i><a href="#">Contact us</a></li>
+                                <li><i class="oi oi-filled oi-fw me-2" data-icon="mail"></i><a href="mailto:info@yourcompany.example.com">info@yourcompany.example.com</a></li>
+                                <li><i class="oi oi-filled oi-fw me-2" data-icon="phone"></i><a href="tel:+1 555-555-5556"><span class="o_force_ltr">+1 555-555-5556</span></a></li>
+                            </ul>
+                            <div class="s_social_media text-start o_not_editable no_icon_color" data-snippet="s_social_media" data-name="Social Media" contenteditable="false">
+                                <h5 class="s_social_media_title d-none" contenteditable="true">Follow us</h5>
+                                <a href="#" class="s_social_media_facebook" target="_blank" aria-label="Facebook">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_facebook"></i>
+                                </a>
+                                <a href="#" class="s_social_media_twitter" target="_blank" aria-label="X">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_x"></i>
+                                </a>
+                                <a href="#" class="s_social_media_linkedin" target="_blank" aria-label="LinkedIn">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_linkedin"></i>
+                                </a>
+                                <a href="./" class="text-800" aria-label="Extra page">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="home"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+                </footer>
+            </div>
+        
+        
+<script src="demo.js"></script>
+
+<aside id="algorid-demo-note" aria-label="About this demo" style="background:#0E0E0D;color:#E6E6E1;font:14px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;padding:14px 20px;text-align:center">Live demo of the <strong>Potmark</strong> theme for Odoo 20 by <a href="https://algorid.com/" style="color:inherit;text-decoration:underline;text-underline-offset:.2em">Algorid</a>. Products, prices and contact details are examples. <a href="https://algorid.com/theme/" style="color:inherit;text-decoration:underline;text-underline-offset:.2em">All Odoo themes</a></aside>
+</body>
+</html>

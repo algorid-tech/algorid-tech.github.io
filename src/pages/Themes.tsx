@@ -8,7 +8,6 @@ type Theme = {
   name: string;
   tagline: string;
   description: string;
-  price: string;
   tags: string[];
   highlights: string[];
   // Odoo Apps page; an empty link shows "Coming soon".
@@ -22,7 +21,6 @@ const themes: Theme[] = [
     tagline: "Every second, accounted for",
     description:
       "A dark, precise theme for watch shops, jewellers and precision-instrument stores. A detector-dial hero on a star field, wide technical headings and outlined signal-yellow buttons.",
-    price: "$99",
     tags: ["Watches", "Jewellery", "Luxury", "eCommerce"],
     highlights: [
       "Full-height hero, steps strip, FAQ and contact banner",
@@ -37,7 +35,6 @@ const themes: Theme[] = [
     tagline: "Flowers for the day that matters",
     description:
       "A theme for online florists and flower delivery shops. The homepage opens on a tear-off calendar sheet with today's date beside your bouquet photo, with occasion buttons right under the headline.",
-    price: "$99",
     tags: ["Florist", "Flower delivery", "Gifts", "eCommerce"],
     highlights: [
       "Live day-sheet hero with occasion buttons",
@@ -45,6 +42,21 @@ const themes: Theme[] = [
       "Three palettes: Weekday, Holiday and Almanac",
     ],
     storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_dayleaf",
+  },
+  {
+    slug: "theme_potmark",
+    name: "Potmark",
+    tagline: "Plants that will like it here",
+    description:
+      "A theme for plant shops and garden centres that sell online and welcome visitors. The homepage opens on a giant nursery plant tag beside your greenhouse photo, with care links for bright windows, shady corners, pets and outdoors.",
+    tags: ["Plant shop", "Garden centre", "Nursery", "eCommerce"],
+    highlights: [
+      "Plant-tag hero with care links, Shop plants and Plan a visit",
+      "Stake-tag product cards and categories on a black nursery tray",
+      "Opening hours with a map, FAQ and three palettes",
+    ],
+    // Empty until the Odoo Apps listing is live: the card shows "Coming soon".
+    storeUrl: "",
   },
 ];
 
@@ -63,10 +75,7 @@ const ThemeCard = ({ theme }: { theme: Theme }) => {
         />
       </a>
       <div className="p-6 flex flex-col flex-1">
-        <div className="flex items-start justify-between gap-4 mb-1">
-          <h2 className="font-display text-2xl font-bold text-foreground">{theme.name}</h2>
-          <span className="font-display text-xl font-bold text-foreground">{theme.price}</span>
-        </div>
+        <h2 className="font-display text-2xl font-bold text-foreground mb-1">{theme.name}</h2>
         <p className="text-primary font-semibold text-sm mb-3">{theme.tagline}</p>
         <p className="text-muted-foreground leading-relaxed mb-5">{theme.description}</p>
         <ul className="space-y-2 mb-5">
@@ -113,15 +122,82 @@ const ThemeCard = ({ theme }: { theme: Theme }) => {
   );
 };
 
+const PAGE_URL = "https://algorid.com/theme/";
+const PAGE_TITLE = "Odoo 20 Website Themes | Algorid";
+const PAGE_DESCRIPTION =
+  "Odoo 20 website themes by Algorid for watch shops, florists and garden centres. Standard Odoo blocks, editable in the website builder, each with a live demo.";
+
+// Head tags for this route. The prerender step snapshots them into the static HTML.
+const PAGE_HEAD: [string, string, string][] = [
+  ["name", "description", PAGE_DESCRIPTION],
+  ["property", "og:url", PAGE_URL],
+  ["property", "og:title", PAGE_TITLE],
+  ["property", "og:description", PAGE_DESCRIPTION],
+  ["property", "og:image", "https://algorid.com/theme/theme_nebula/cover.webp"],
+  ["name", "twitter:url", PAGE_URL],
+  ["name", "twitter:title", PAGE_TITLE],
+  ["name", "twitter:description", PAGE_DESCRIPTION],
+  ["name", "twitter:image", "https://algorid.com/theme/theme_nebula/cover.webp"],
+];
+
+const themesJsonLd = () => ({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": PAGE_URL,
+      url: PAGE_URL,
+      name: PAGE_TITLE,
+      description: PAGE_DESCRIPTION,
+      inLanguage: "en",
+      isPartOf: { "@type": "WebSite", name: "Algorid", url: "https://algorid.com/" },
+      mainEntity: { "@id": `${PAGE_URL}#themes` },
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${PAGE_URL}#themes`,
+      itemListElement: themes.map((theme, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `https://algorid.com/theme/${theme.slug}/`,
+        name: `${theme.name} Theme for Odoo 20`,
+      })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Algorid", item: "https://algorid.com/" },
+        { "@type": "ListItem", position: 2, name: "Odoo themes", item: PAGE_URL },
+      ],
+    },
+  ],
+});
+
 const Themes = () => {
   useEffect(() => {
-    document.title = "Odoo 20 Website Themes | Algorid";
+    document.title = PAGE_TITLE;
+    const restore: (() => void)[] = [];
     const canonical = document.querySelector('link[rel="canonical"]');
-    const prev = canonical?.getAttribute("href");
-    canonical?.setAttribute("href", "https://algorid.com/theme/");
-    return () => {
-      if (prev) canonical?.setAttribute("href", prev);
-    };
+    const prevCanonical = canonical?.getAttribute("href");
+    canonical?.setAttribute("href", PAGE_URL);
+    restore.push(() => prevCanonical && canonical?.setAttribute("href", prevCanonical));
+    for (const [attr, key, value] of PAGE_HEAD) {
+      let tag = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
+      if (!tag) {
+        tag = document.createElement("meta");
+        tag.setAttribute(attr, key);
+        document.head.appendChild(tag);
+      }
+      const prev = tag.getAttribute("content");
+      tag.setAttribute("content", value);
+      restore.push(() => (prev === null ? tag?.remove() : tag?.setAttribute("content", prev)));
+    }
+    const ld = document.createElement("script");
+    ld.type = "application/ld+json";
+    ld.text = JSON.stringify(themesJsonLd());
+    document.head.appendChild(ld);
+    restore.push(() => ld.remove());
+    return () => restore.forEach((fn) => fn());
   }, []);
 
   return (
@@ -150,7 +226,7 @@ const Themes = () => {
             </p>
           </header>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
             {themes.map((theme) => (
               <ThemeCard key={theme.slug} theme={theme} />
             ))}
