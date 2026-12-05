@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="description" content="Live demo of Shelfmark, an Odoo 20 theme for bookshops with a stationery counter: a two-ink riso hero with a title and author search, shelves, new books and an orders FAQ."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://algorid.com/theme/theme_shelfmark/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Algorid"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:title" content="Shelfmark Theme for Odoo 20 | Live Demo | Algorid"/>
+<meta property="og:description" content="Live demo of Shelfmark, an Odoo 20 theme for bookshops with a stationery counter: a two-ink riso hero with a title and author search, shelves, new books and an orders FAQ."/>
+<meta property="og:url" content="https://algorid.com/theme/theme_shelfmark/"/>
+<meta property="og:image" content="https://algorid.com/theme/theme_shelfmark/og.jpg"/>
+<meta property="og:image:type" content="image/jpeg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Shelfmark theme for Odoo 20, homepage preview"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Shelfmark Theme for Odoo 20 | Live Demo | Algorid"/>
+<meta name="twitter:description" content="Live demo of Shelfmark, an Odoo 20 theme for bookshops with a stationery counter: a two-ink riso hero with a title and author search, shelves, new books and an orders FAQ."/>
+<meta name="twitter:image" content="https://algorid.com/theme/theme_shelfmark/og.jpg"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://algorid.com/theme/theme_shelfmark/","url":"https://algorid.com/theme/theme_shelfmark/","name":"Shelfmark Theme for Odoo 20 | Live Demo | Algorid","description":"Live demo of Shelfmark, an Odoo 20 theme for bookshops with a stationery counter: a two-ink riso hero with a title and author search, shelves, new books and an orders FAQ.","inLanguage":"en-US","isPartOf":{"@type":"WebSite","name":"Algorid","url":"https://algorid.com/"},"about":{"@id":"https://algorid.com/theme/theme_shelfmark/#theme"},"primaryImageOfPage":"https://algorid.com/theme/theme_shelfmark/cover.webp"},{"@type":"SoftwareApplication","@id":"https://algorid.com/theme/theme_shelfmark/#theme","name":"Shelfmark Theme for Odoo 20","applicationCategory":"BusinessApplication","applicationSubCategory":"Odoo website theme","operatingSystem":"Odoo 20 (Community and Enterprise)","description":"Odoo 20 website theme for independent bookshops and stationery shops.","image":"https://algorid.com/theme/theme_shelfmark/cover.webp","url":"https://algorid.com/theme/theme_shelfmark/","author":{"@type":"Organization","name":"Algorid Limited","url":"https://algorid.com/"},"installUrl":"https://apps.odoo.com/apps/themes/20.0/theme_shelfmark"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Algorid","item":"https://algorid.com/"},{"@type":"ListItem","position":2,"name":"Odoo themes","item":"https://algorid.com/theme/"},{"@type":"ListItem","position":3,"name":"Shelfmark theme","item":"https://algorid.com/theme/theme_shelfmark/"}]}]}</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oZ8RODGR-Zn1g.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oZ8RODPR-Zn1g.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oZ8RODER-Zn1g.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oZ8RODFR-Zn1g.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oZ8RODLR-Y.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUS2zcLig.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUb2zcLig.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUQ2zcLig.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUR2zcLig.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUf2zc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUS2zcLig.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUb2zcLig.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUQ2zcLig.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUR2zcLig.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUf2zc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUS2zcLig.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUb2zcLig.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUQ2zcLig.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUR2zcLig.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUf2zc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUS2zcLig.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUb2zcLig.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUQ2zcLig.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUR2zcLig.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librefranklin/v20/jizDREVItHgc8qDIbSTKq4XkRiUf2zc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'League Gothic';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/leaguegothic/v13/qFdR35CBi4tvBz81xy7WG7ep-BQAY7Krj7feObpH_9aug9UKQw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'League Gothic';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/leaguegothic/v13/qFdR35CBi4tvBz81xy7WG7ep-BQAY7Krj7feObpH_9avg9UKQw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'League Gothic';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/leaguegothic/v13/qFdR35CBi4tvBz81xy7WG7ep-BQAY7Krj7feObpH_9ahg9U.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/courierprime/v11/u-4n0q2lgwslOqpF_6gQ8kELawRZVsf6lvg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/courierprime/v11/u-4n0q2lgwslOqpF_6gQ8kELawRZWMf6.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/courierprime/v11/u-450q2lgwslOqpF_6gQ8kELaw9pWt_-.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/courierprime/v11/u-450q2lgwslOqpF_6gQ8kELawFpWg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/courierprime/v11/u-4k0q2lgwslOqpF_6gQ8kELY7pMT-7fq8Ho.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/courierprime/v11/u-4k0q2lgwslOqpF_6gQ8kELY7pMT-Dfqw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<title>Shelfmark Theme for Odoo 20 | Live Demo | Algorid</title>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link rel="preload" as="image" href="assets/shelfmark_books.webp" fetchpriority="high"/>
+<link href="assets/theme.css" rel="stylesheet"/>
+</head>
+<body class="o_id_1711 o_website_url_home" is-ready="true">
+        
+
+
+
+
+
+        <div id="wrapwrap" class="homepage   ">
+            <a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
+                <header id="top" data-anchor="true" data-name="Header" data-extra-items-toggle-aria-label="Extra items button" class="o_header_standard o_top_fixed_element" style="transition: none;">
+    <span id="o_fake_header_disclaimer"></span>
+    <nav data-name="Navbar" aria-label="Main" class="navbar navbar-expand-lg navbar-light o_colored_level o_cc d-none d-lg-block ">
+        
+
+            <div id="o_main_nav" class="o_main_nav container">
+                
+    <a data-name="Navbar Logo" href="./" class="navbar-brand logo me-4">
+            
+            <span role="img" aria-label="Logo of My Website" title="My Website"><img src="assets/website_logo.svg" class="img img-fluid" width="95" height="40" alt="My Website" loading="lazy"></span>
+        </a>
+    
+                
+    <ul role="menu" id="top_menu" class="nav navbar-nav top_menu me-auto">
+        
+                    
+
+    <li role="presentation" class="nav-item ">
+        <a role="menuitem" href="./" class="nav-link active">
+            <span>Home</span>
+        </a>
+    </li>
+
+    <li role="presentation" class="nav-item ">
+        <a role="menuitem" href="shop.html" class="nav-link ">
+            <span>Shop</span>
+        </a>
+    </li>
+                
+    </ul>
+                
+                <ul class="navbar-nav align-items-center gap-2 flex-shrink-0 justify-content-end ps-3">
+                    
+        <li class=" divider d-none"></li> 
+        <li class="o_wsale_my_cart  ">
+            <a href="#" aria-label="eCommerce cart" class="o_navlink_background btn position-relative rounded-circle p-1 text-center text-reset">
+                <div class="">
+                    <i class="oi oi-stack" data-icon="shopping_cart"></i>
+                    <sup class="my_cart_quantity badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+                </div>
+            </a>
+        </li>
+        <li class="o_wsale_my_wish d-none  o_wsale_my_wish_hide_empty">
+            <a href="#" class="o_navlink_background btn position-relative rounded-circle p-1 text-center text-reset">
+                <div class="">
+                    <i class="oi oi-1x oi-filled oi-stack" data-icon="favorite"></i>
+                    <sup class="my_wish_quantity o_animate_blink badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+                </div>
+            </a>
+        </li>
+        <li class="">
+    
+        <form method="get" class="o_searchbar_form s_searchbar_input o_header_searchbar o_no_save " action="#" data-snippet="s_searchbar_input">
+            <a role="button" title="Search" href="#" class="o_search_btn o_navlink_background rounded-circle p-1 lh-1 text-reset btn o_not_editable">
+                <i class="oi-stack lh-lg oi" data-icon="search" role="img"></i>
+            </a>
+            <div role="search" class=" o_search_input_group input-group d-none" data-force-modal-trigger="True">
+        <input type="search" name="search" class="border-0 bg-light search-query form-control oe_search_box" placeholder="Search..." data-search-type="all" data-limit="30" data-order-by="name asc" autocomplete="off">
+        <button type="submit" aria-label="Search" title="Search" class=" btn btn-light oe_search_button">
+            <span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" style="--spinner-border-width: 0.1em;" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </span>
+            <small class="o_search_found_results d-none">
+                <span class="o_search_count">0</span> result(s)
+            </small>
+            <i data-icon="search" class=" oi"></i>
+        </button>
+    </div>
+
+            <input name="order" type="hidden" class="o_search_order_by oe_unremovable" value="name asc">
+            
+        </form>
+        </li>
+                    
+        <li class="">
+                <div data-name="Text" class="s_text_block ">
+                    <a href="tel:+1 555-555-5556" class="nav-link o_nav-link_secondary p-2">
+                        <i class="oi oi-1x oi-fw oi-filled me-1" data-icon="phone"></i>
+                        <span class="o_force_ltr"><small>+1 555-555-5556</small></span>
+                    </a>
+                </div>
+        </li>
+                    
+                    
+            <li name="header_pricelist_selector" class="o_header_pricelist_selector ">
+        <div name="pricelist_selector" class=" dropdown o_typeahead d-print-none">
+            <button type="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-haspopup="true" aria-expanded="false" class="dropdown-toggle nav-link" aria-label="Pricelist: USD">
+                <span class="text-truncate ">USD</span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-end">
+                <a class="dropdown-item active" aria-current="true" href="shop.html">
+                    <span>USD</span>
+                </a><a class="dropdown-item " href="shop.html">
+                    <span>EUR</span>
+                </a>
+            </div>
+        </div>
+            </li>
+                    
+            <li class=" o_no_autohide_item">
+                <a href="#" class="o_nav_link_btn nav-link border px-3">Sign in</a>
+            </li>
+                    
+                    
+                </ul>
+            </div>
+        
+    </nav>
+
+    <nav data-name="Navbar" aria-label="Mobile" class="navbar  navbar-light o_colored_level o_cc o_header_mobile d-block d-lg-none ">
+        
+
+        <div class="o_main_nav container flex-wrap justify-content-between">
+            <div class="d-flex flex-grow-1">
+                
+    <a data-name="Navbar Logo" href="./" class="navbar-brand logo ">
+            
+            <span role="img" aria-label="Logo of My Website" title="My Website"><img src="assets/website_logo.svg" class="img img-fluid" width="95" height="40" alt="My Website" loading="lazy" style="min-height: 1px;"></span>
+        </a>
+    
+                <ul class="o_header_mobile_buttons_wrap navbar-nav d-flex flex-row align-items-center gap-2 mb-0 ms-auto">
+        <li class=" divider d-none"></li> 
+        <li class="o_wsale_my_cart  ">
+            <a href="#" aria-label="eCommerce cart" class="o_navlink_background_hover btn position-relative rounded-circle border-0 p-1 text-reset">
+                <div class="">
+                    <i class="oi oi-stack" data-icon="shopping_cart"></i>
+                    <sup class="my_cart_quantity badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+                </div>
+            </a>
+        </li>
+        <li class="o_wsale_my_wish d-none  o_wsale_my_wish_hide_empty">
+            <a href="#" class="o_navlink_background_hover btn position-relative rounded-circle border-0 p-1 text-reset">
+                <div class="">
+                    <i class="oi oi-1x oi-filled oi-stack" data-icon="favorite"></i>
+                    <sup class="my_wish_quantity o_animate_blink badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 d-none">0</sup>
+                </div>
+            </a>
+        </li></ul>
+            </div>
+            <button class="nav-link btn p-2 o_not_editable" type="button" data-bs-toggle="offcanvas" data-bs-target="#top_menu_collapse_mobile" aria-controls="top_menu_collapse_mobile" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="top_menu_collapse_mobile" class="offcanvas offcanvas-end o_navbar_mobile">
+                <div class="offcanvas-header justify-content-end o_not_editable">
+                    <button type="button" class="nav-link btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body d-flex flex-column justify-content-between h-100 w-100 pt-0">
+                    <ul class="navbar-nav">
+                        
+        <li class="">
+    
+        <form method="get" class="o_searchbar_form s_searchbar_input o_header_searchbar o_no_save mt-1" action="#" data-snippet="s_searchbar_input">
+            <div role="search" class="mb-3 o_search_input_group input-group " data-force-modal-trigger="True">
+        <input type="search" name="search" class="border-0 rounded-start-pill text-bg-light ps-3 search-query form-control oe_search_box" placeholder="Search..." data-search-type="all" data-limit="30" data-order-by="name asc" autocomplete="off">
+        <button type="submit" aria-label="Search" title="Search" class="rounded-end-pill bg-o-color-3 pe-3 btn btn-light oe_search_button">
+            <span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" style="--spinner-border-width: 0.1em;" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </span>
+            <small class="o_search_found_results d-none">
+                <span class="o_search_count">0</span> result(s)
+            </small>
+            <i data-icon="search" class=" oi"></i>
+        </button>
+    </div>
+
+            <input name="order" type="hidden" class="o_search_order_by oe_unremovable" value="name asc">
+            
+        </form>
+        </li>
+                        
+                        <li>
+    <ul role="menu" class="nav navbar-nav top_menu  o_mega_menu_is_offcanvas mx-n3  ">
+        
+                                
+
+    <li role="presentation" class="nav-item border-top  px-0">
+        <a role="menuitem" href="./" class="nav-link p-3 text-wrap active">
+            <span>Home</span>
+        </a>
+    </li>
+
+    <li role="presentation" class="nav-item border-top border-bottom px-0">
+        <a role="menuitem" href="shop.html" class="nav-link p-3 text-wrap ">
+            <span>Shop</span>
+        </a>
+    </li>
+                            
+    </ul>
+                        </li>
+                        
+        <li class="">
+                <div data-name="Text" class="s_text_block mt-2">
+                    <a href="tel:+1 555-555-5556" class="nav-link o_nav-link_secondary p-2">
+                        <i class="oi oi-1x oi-fw oi-filled me-1" data-icon="phone"></i>
+                        <span class="o_force_ltr"><small>+1 555-555-5556</small></span>
+                    </a>
+                </div>
+        </li>
+                        
+                    </ul>
+                    <ul class="navbar-nav gap-2 mt-3 w-100">
+                        
+            <li name="header_pricelist_selector" class="o_header_pricelist_selector ">
+        <div name="pricelist_selector" class="dropup dropdown o_typeahead d-print-none">
+            <button type="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-haspopup="true" aria-expanded="false" class="dropdown-toggle nav-link d-flex align-items-center w-100" aria-label="Pricelist: USD">
+                <span class="text-truncate me-auto small">USD</span>
+            </button>
+            <div class="dropdown-menu w-100">
+                <a class="dropdown-item active" aria-current="true" href="shop.html">
+                    <span class="me-auto small">USD</span>
+                </a><a class="dropdown-item " href="shop.html">
+                    <span class="me-auto small">EUR</span>
+                </a>
+            </div>
+        </div>
+            </li>
+                        
+            <li class=" o_no_autohide_item">
+                <a href="#" class="nav-link o_nav_link_btn w-100 border text-center">Sign in</a>
+            </li>
+                        
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+    
+    </nav>
+    </header>
+                <main class="">
+                    
+        <div id="wrap" class="oe_structure"><section class="s_cover o_cc o_shelfmark_press o_cc1 pt0 pb0" data-snippet="s_cover">
+        <div class="container s_allow_columns">
+            <div class="row align-items-stretch">
+            <div class="col-lg-7 o_shelfmark_copy">
+                <h1 class="o_shelfmark_title">New books. Good paper.</h1>
+                <p class="lead">An independent bookshop with a stationery counter: new fiction and non-fiction, children's books, notebooks, pens and bookmarks.</p>
+                <div class="o_shelfmark_find">
+    
+        <form method="get" class="o_searchbar_form s_searchbar_input " action="shop.html" data-snippet="s_searchbar_input">
+            <div role="search" class=" o_search_input_group input-group ">
+        <input type="search" name="search" class="o_shelfmark_find_input search-query form-control oe_search_box" placeholder="Search by title or author" data-search-type="products" data-limit="6" data-order-by="name asc" autocomplete="off">
+        <button type="submit" aria-label="Search" title="Search" class="btn-primary btn btn-light oe_search_button">
+            <span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" style="--spinner-border-width: 0.1em;" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </span>
+            <small class="o_search_found_results d-none">
+                <span class="o_search_count">0</span> result(s)
+            </small>
+            <i data-icon="search" class=" oi"></i>
+        </button>
+    </div>
+
+            <input name="order" type="hidden" class="o_search_order_by oe_unremovable" value="name asc">
+            
+        </form>
+                </div>
+                <p class="o_shelfmark_actions">
+                    <a href="shop.html" class="btn btn-lg btn-secondary o_translate_inline">Browse books</a>
+                    
+                    <a href="shop.html" class="btn btn-lg btn-link o_shelfmark_counter_link o_translate_inline">The stationery counter</a>
+                </p>
+            </div>
+            <div class="col-lg-5 o_shelfmark_window_col">
+                <div class="o_shelfmark_window">
+                    <img src="assets/shelfmark_books.webp" class="img o_shelfmark_photo" fetchpriority="high" width="960" height="1200" alt="A tall stack of paperbacks and hardbacks on a table by a bright window" loading="eager">
+                </div>
+            </div>
+        </div>
+    </div>
+    </section><section id="main_section" data-snippet="s_dynamic_snippet_category_list" class="s_dynamic_snippet_category_list oe_website_sale s_dynamic_category_clickable_items s_dynamic_snippet_category s_dynamic_category_no_arrows s_dynamic pt64 pb64 s_product_public_category_clickable_items o_colored_level o_cc o_cc4" data-custom-template-data="{&quot;size&quot;:2,&quot;alignmentClass&quot;:&quot;align_category_center&quot;,&quot;buttonText&quot;:&quot;Explore Now&quot;,&quot;colSpanTwo&quot;:true,&quot;parentCategoryId&quot;:null}" data-number-of-records="10" data-filter-id="8" data-template-key="website_sale.dynamic_filter_template_product_public_category_clickable_items" data-show-parent="true" data-columns="4" data-rounded="0" data-gap="3" data-size="medium" data-alignment="center" data-button="Explore Now">
+            <div class="s_dynamic_snippet_container container">
+                <div class="row s_nb_column_fixed">
+                    
+                    <section class="s_dynamic_snippet_holder d-none px-4 placeholder-glow">
+                        <div class="row">
+                            <span class="placeholder col-3 rounded"></span>
+                            <span class="placeholder col-2 offset-7 rounded"></span>
+                            <span class="placeholder mt-3 col-6 rounded"></span>
+                        </div>
+                        <div class="row mt-4">
+                            <span class="placeholder col-12 rounded" style="height: 250px;"></span>
+                        </div>
+                    </section>
+                    <section class="d-flex flex-column s_dynamic_snippet_title oe_unremovable oe_unmovable mb-lg-0 pb-3 pb-md-0 s_col_no_resize">
+                        <div class="w-lg-50">
+                            <h2 class="h3">Browse the shelves</h2>
+                            <p class="lead">Fiction, non-fiction, children's books and the stationery counter.</p>
+                        </div>
+                        <div>
+                            <a class="btn btn-secondary" href="shop.html">See All <i class="oi ms-2" data-icon="east" role="img"></i></a>
+                        </div>
+                    </section>
+                    <section class="s_dynamic_snippet_content oe_unremovable oe_unmovable o_not_editable col s_col_no_resize ">
+                        <div class="css_non_editable_mode_hidden">
+                            <div class="missing_option_warning alert alert-info fade show d-none d-print-none rounded-0">
+                                Your Dynamic Snippet will be displayed here... This message is displayed because you did not provide enough options to retrieve its content.<br>
+                            </div>
+                        </div>
+                        <div class="dynamic_snippet_template"><div contenteditable="false" class="o_category_container d-grid gap-3 rounded-0" style="--DynamicCategory-columns: 4; grid-auto-rows: minmax(15vh, auto);"><div name="category_item" class="s_dynamic_category_item position-relative bg-black overflow-hidden oe_unremovable oe_unmovable opacity-trigger-hover" role="article" data-category-id="50" style="grid-row: span 2; grid-column: span 1">
+                <div class="overflow-hidden">
+                    <img name="category_image" loading="lazy" alt="Category Image" class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/img_c7d7d781b3.webp">
+                </div>
+                <div name="category_overlay" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))" class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0">
+            <span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+                    <h3 class="h4 mb-0">Fiction</h3>
+                    <a name="category_button" role="button" class="s_dynamic_category_button btn btn-primary align-self-start oe_unremovable stretched-link h-0 p-0 opacity-0 o_not_editable o_not-animable" href="shop.html">Explore Now</a>
+            <p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3">
+                <i class="oi oi-lg" data-icon="east"></i>
+            </p>
+                </div>
+            </div>
+            <div name="category_item" class="s_dynamic_category_item position-relative bg-black overflow-hidden oe_unremovable oe_unmovable opacity-trigger-hover" role="article" data-category-id="51" style="grid-row: span 2; grid-column: span 1">
+                <div class="overflow-hidden">
+                    <img name="category_image" loading="lazy" alt="Category Image" class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/img_e1a925511a.webp">
+                </div>
+                <div name="category_overlay" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))" class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0">
+            <span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+                    <h3 class="h4 mb-0">Non-fiction</h3>
+                    <a name="category_button" role="button" class="s_dynamic_category_button btn btn-primary align-self-start oe_unremovable stretched-link h-0 p-0 opacity-0 o_not_editable o_not-animable" href="shop.html">Explore Now</a>
+            <p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3">
+                <i class="oi oi-lg" data-icon="east"></i>
+            </p>
+                </div>
+            </div>
+            <div name="category_item" class="s_dynamic_category_item position-relative bg-black overflow-hidden oe_unremovable oe_unmovable opacity-trigger-hover" role="article" data-category-id="53" style="grid-row: span 2; grid-column: span 1">
+                <div class="overflow-hidden">
+                    <img name="category_image" loading="lazy" alt="Category Image" class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/img_ff780b76da.webp">
+                </div>
+                <div name="category_overlay" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))" class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0">
+            <span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+                    <h3 class="h4 mb-0">Children's books</h3>
+                    <a name="category_button" role="button" class="s_dynamic_category_button btn btn-primary align-self-start oe_unremovable stretched-link h-0 p-0 opacity-0 o_not_editable o_not-animable" href="shop.html">Explore Now</a>
+            <p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3">
+                <i class="oi oi-lg" data-icon="east"></i>
+            </p>
+                </div>
+            </div>
+            <div name="category_item" class="s_dynamic_category_item position-relative bg-black overflow-hidden oe_unremovable oe_unmovable opacity-trigger-hover" role="article" data-category-id="54" style="grid-row: span 2; grid-column: span 1">
+                <div class="overflow-hidden">
+                    <img name="category_image" loading="lazy" alt="Category Image" class="o_category_image img-fluid position-absolute w-100 h-100 object-fit-cover transition-base" src="assets/shop/img_56c9515ccf.webp">
+                </div>
+                <div name="category_overlay" style="background: var(--category-overlay-color, rgba(0, 0, 0, 0.25))" class="p-3 position-relative w-100 h-100 d-flex flex-column justify-content-between align_category_center z-0">
+            <span class="o_category_filter position-absolute start-0 top-0 end-0 bottom-0 bg-black-25 transition-base z-n1" aria-hidden="true"></span>
+                    <h3 class="h4 mb-0">Notebooks</h3>
+                    <a name="category_button" role="button" class="s_dynamic_category_button btn btn-primary align-self-start oe_unremovable stretched-link h-0 p-0 opacity-0 o_not_editable o_not-animable" href="shop.html">Explore Now</a>
+            <p class="s_dynamic_category_arrow position-absolute end-0 bottom-0 mb-3 me-3">
+                <i class="oi oi-lg" data-icon="east"></i>
+            </p>
+                </div>
+            </div></div></div>
+                    </section>
+                </div>
+            </div>
+        </section><section id="main_section" data-snippet="s_dynamic_snippet_products_grid" class="s_dynamic_snippet_products_grid oe_website_sale o_dynamic_carousel_snippet s_dynamic_snippet_products o_carousel_multi_items o_wsale_products_opt_layout_catalog o_wsale_products_opt_name_color_regular o_wsale_products_opt_rounded_2 o_wsale_products_opt_thumb_cover o_wsale_products_opt_img_secondary_show o_wsale_products_opt_img_hover_zoom_out_light o_wsale_products_opt_has_cta o_wsale_products_opt_actions_onhover o_wsale_products_opt_has_wishlist o_wsale_products_opt_wishlist_fixed o_wsale_products_opt_actions_subtle o_wsale_products_opt_cc1 s_dynamic pt64 pb64 s_product_product_products_item o_colored_level o_wsale_products_opt_design_cards o_wsale_products_opt_has_comparison" data-custom-template-data="{}" data-number-of-records="8" data-grid-columns="4" data-mobile-columns="2" data-filter-id="2" data-template-key="website_sale.dynamic_filter_template_product_product_products_item" data-product-category-id="all" data-number-of-elements="4" data-number-of-elements-small-devices="2" data-split-variants="true">
+            <div class="s_dynamic_snippet_container container">
+                <div class="row s_nb_column_fixed">
+                    
+                    <section class="s_dynamic_snippet_holder d-none px-4 placeholder-glow">
+                        <div class="row">
+                            <span class="placeholder col-3 rounded"></span>
+                            <span class="placeholder col-2 offset-7 rounded"></span>
+                            <span class="placeholder mt-3 col-6 rounded"></span>
+                        </div>
+                        <div class="row mt-4">
+                            <span class="placeholder col-12 rounded" style="height: 250px;"></span>
+                        </div>
+                    </section>
+                    <section class="d-flex flex-column justify-content-between s_dynamic_snippet_title oe_unremovable oe_unmovable mb-lg-0 pb-3 pb-md-0 s_col_no_resize s_dynamic_snippet_title_aside col-lg-3 flex-lg-column justify-content-lg-start">
+                        <div>
+                            <h2 class="h3">New on the shelves</h2>
+                            <p class="lead">The latest books and paper added to the shop.</p>
+                        </div>
+                        <div>
+                            <a class="btn btn-secondary" href="shop.html">Shop all</a>
+                        </div>
+                    </section>
+                    <section class="s_dynamic_snippet_content oe_unremovable oe_unmovable o_not_editable col s_col_no_resize ">
+                        <div class="css_non_editable_mode_hidden">
+                            <div class="missing_option_warning alert alert-info fade show d-none d-print-none rounded-0">
+                                Your Dynamic Snippet will be displayed here... This message is displayed because you did not provide enough options to retrieve its content.<br>
+                            </div>
+                        </div>
+                        <div class="dynamic_snippet_template"><div class="s_dynamic_snippet_grid_container py-3" data-grid-columns="4" data-mobile-columns="2"><div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="A Grammar of Rivers" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="A Grammar of Rivers">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_63f22bd11d.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="A Grammar of Rivers" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>A Grammar of Rivers</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">12.00</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="68" data-product-selected="True" data-product-template-id="47" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="68" data-product-template-id="47" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="Squared Exercise Book" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="Squared Exercise Book">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_2de6613adf.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Squared Exercise Book" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>Squared Exercise Book</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">4.00</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="62" data-product-selected="True" data-product-template-id="41" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="62" data-product-template-id="41" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="Plain Pocket Notebook" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="Plain Pocket Notebook">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_bb847921e3.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Plain Pocket Notebook" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>Plain Pocket Notebook</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">6.50</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="63" data-product-selected="True" data-product-template-id="42" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="63" data-product-template-id="42" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="Dot Grid Journal" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="Dot Grid Journal">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_c7aeacfdc4.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Dot Grid Journal" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>Dot Grid Journal</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">16.00</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="64" data-product-selected="True" data-product-template-id="43" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="64" data-product-template-id="43" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="Ruled Notebook A5" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="Ruled Notebook A5">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_2692db5c6b.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Ruled Notebook A5" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>Ruled Notebook A5</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">12.00</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="65" data-product-selected="True" data-product-template-id="44" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="65" data-product-template-id="44" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="The Lighthouse Fox" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="The Lighthouse Fox">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_ac056d7626.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="The Lighthouse Fox" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>The Lighthouse Fox</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">8.50</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="66" data-product-selected="True" data-product-template-id="45" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="66" data-product-template-id="45" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="The Quiet Engine" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="The Quiet Engine">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_1d998b80c9.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="The Quiet Engine" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>The Quiet Engine</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">21.00</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="67" data-product-selected="True" data-product-template-id="46" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="67" data-product-template-id="46" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div role="article" class="oe_product_cart o_carousel_product_card d-flex " aria-label="Paper Moons" data-publish="on" data-product-tracking-info="{}" data-product-ga-currency="USD">
+    
+    <div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+        
+
+        <a contenteditable="false" href="shop.html" class="oe_product_image_link position-relative product.image()" title="Paper Moons">
+            
+            <span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img src="assets/shop/img_05398a387b.webp" class="img img-fluid oe_product_image_img h-100 w-100" alt="Paper Moons" loading="lazy"></span>
+
+            
+
+            
+        <span class="o_ribbons  z-1"></span>
+        </a>
+    </div>
+                    <div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+    <div class="o_wsale_product_info_attributes_wrapper">
+        
+
+        
+        <div class="o_wsale_product_information_text">
+            
+            <h6 class="o_wsale_products_item_title text-break">
+                <a class="text-decoration-none" href="shop.html">
+                    <span>Paper Moons</span>
+                </a>
+            </h6>
+            
+
+        
+                <div class="oe_subdescription_wrapper">
+                    <div class="oe_subdescription text-muted small" contenteditable="false">
+                        
+                    </div>
+                </div>
+            
+            
+        </div>
+    </div>
+                        <div class="o_wsale_product_sub justify-content-between gap-2">
+                            
+                            <div class="product_price" aria-label="Price information">
+                <span class="mb-0 fw-bold" name="product_price">$&nbsp;<span class="oe_currency_value">9.99</span></span>
+                            </div>
+                            
+                            <div class="oe_website_sale o_wsale_product_btn">
+                                <div class="o_wsale_product_action_row">
+                                        <button name="add_to_cart" class="o_wsale_product_btn_primary btn" title="Add to Cart" data-product-id="69" data-product-selected="True" data-product-template-id="48" data-product-type="consu" data-show-quantity="True">
+                                            
+                                            <i class="oi oi-fw" data-icon="shopping_cart" role="presentation"></i><span class="o_label small ms-1">Add to Cart</span>
+                                        </button>
+                                </div>
+            
+        
+
+        <button class="btn o_add_wishlist " data-product-id="69" data-product-template-id="48" title="Add to wishlist">
+            <span data-icon="favorite" role="presentation" class="oi o_not-animable "></span>
+            <span class="o_label small ms-2">Add to wishlist</span>
+        </button>
+                            </div>
+                        </div>
+                    </div>
+                </div></div></div>
+                    </section>
+                </div>
+            </div>
+        </section><section class="s_text_image pt80 pb80 o_shelfmark_counter o_cc o_cc1" data-snippet="s_text_image">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 pt16 pb16">
+                    <h2>The stationery counter</h2>
+    <p>Notebooks, journals, pens, pencils, bookmarks, book covers and reading lights, chosen to sit beside the books on our shelves.</p>
+    <p>Add your own details here: gift wrap, card messages, or the paper and pen makers you stock.</p>
+    <p><a href="shop.html" class="btn btn-primary o_translate_inline">Shop stationery</a>
+    </p>
+                </div>
+                <div class="col-lg-6 offset-lg-1 pt16 pb16">
+                    <img src="assets/shelfmark_notebooks.webp" class="img img-fluid mx-auto o_shelfmark_framed" alt="Four plain notebooks in green, blue, grey and red stacked on a wooden table" loading="lazy">
+    </div>
+            </div>
+        </div>
+    </section><section class="s_faq_collapse o_cc o_cc1 pt80 pb80" data-vcss="001" data-snippet="s_faq_collapse">
+        <div class="container">
+            <div class="row align-items-start s_nb_column_fixed">
+                <div class="col-lg-4 pt16">
+                    <h2>Orders and gift wrap</h2>
+    <p class="lead">Special orders, wrapping and delivery, answered before you order.</p>
+    </div>
+                <div class="col-lg-7 offset-lg-1 s_col_no_bgcolor" data-name="Accordion Box">
+    <div data-name="Accordion" class="s_accordion">
+        <div id="myCollapse" class="accordion-flush accordion">
+            <div class="accordion-item position-relative z-1" data-name="Accordion Item">
+                <button type="button" class="accordion-header accordion-button justify-content-between gap-2 bg-transparent h6-fs fw-bold text-decoration-none text-reset transition-none" data-bs-toggle="collapse" aria-expanded="true" id="accordion-button498931_1" data-bs-target="#myCollapseTab498931_1" aria-controls="myCollapseTab498931_1"><span class="flex-grow-1">Can you order a book that is not on your shelves?</span>
+    </button>
+                <div class="accordion-collapse collapse show" data-bs-parent="#myCollapse" role="region" id="myCollapseTab498931_1" aria-labelledby="accordion-button498931_1">
+                    <div class="accordion-body">
+            <p>Explain how special orders work: what you need from the customer, how they hear when it arrives, and whether they pay in advance.</p>
+        </div>
+    </div>
+            </div>
+            <div class="accordion-item position-relative z-1" data-name="Accordion Item">
+                <button type="button" class="accordion-header accordion-button collapsed justify-content-between gap-2 bg-transparent h6-fs fw-bold text-decoration-none text-reset transition-none" data-bs-toggle="collapse" aria-expanded="false" id="accordion-button498931_2" data-bs-target="#myCollapseTab498931_2" aria-controls="myCollapseTab498931_2"><span class="flex-grow-1">Do you gift-wrap books and stationery?</span>
+    </button>
+                <div class="accordion-collapse collapse" data-bs-parent="#myCollapse" role="region" id="myCollapseTab498931_2" aria-labelledby="accordion-button498931_2">
+                    <div class="accordion-body">
+            <p>Describe your gift wrap and card messages, what they cost, and how to ask for them at checkout.</p>
+        </div>
+    </div>
+            </div>
+            <div class="accordion-item position-relative z-1" data-name="Accordion Item">
+                <button type="button" class="accordion-header accordion-button collapsed justify-content-between gap-2 bg-transparent h6-fs fw-bold text-decoration-none text-reset transition-none" data-bs-toggle="collapse" aria-expanded="false" id="accordion-button498931_3" data-bs-target="#myCollapseTab498931_3" aria-controls="myCollapseTab498931_3"><span class="flex-grow-1">How do you send books, and can I collect in the shop?</span>
+    </button>
+                <div class="accordion-collapse collapse" data-bs-parent="#myCollapse" role="region" id="myCollapseTab498931_3" aria-labelledby="accordion-button498931_3">
+                    <div class="accordion-body">
+            <p>List your delivery options and areas, your packaging, and when an order is ready to collect from the shop.</p>
+        </div>
+    </div>
+            </div>
+        </div>
+    </div>
+                </div>
+            </div>
+        </div>
+    </section><section class="s_call_to_action o_cc o_shelfmark_close o_cc3 pt80 pb80" data-snippet="s_call_to_action">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-9">
+                    <h2 class="display-5">Looking for a particular book?</h2>
+    <p class="lead">Send us the title, author or ISBN and we will tell you whether we can order it in for you.</p>
+    </div>
+                <div class="col-lg-3">
+                    <p class="text-lg-end">
+            <a href="#" class="btn btn-primary btn-lg o_translate_inline">Request a book</a>
+        </p>
+    </div>
+            </div>
+        </div>
+    </section></div>
+    
+        
+                <owl-root contenteditable="false" style="display: contents;"><div class="o_not_editable position-absolute top-0 start-0 bottom-0 end-0 d-flex align-items-end justify-content-end p-0 pe-none"></div></owl-root></main>
+                <footer id="bottom" data-anchor="true" data-name="Footer" class="o_footer o_colored_level o_cc ">
+                    <div id="footer" class="oe_structure oe_structure_solo border text-break" style="--box-border-left-width: 0px; --box-border-right-width: 0px;">
+            <section class="s_text_block pt40 pb16" data-snippet="s_text_block" data-name="Container">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-2 pt24 pb24">
+                            <h5>Useful Links</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="./">Home</a></li>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Products</a></li>
+                                <li><a href="#">Services</a></li>
+                                <li><a href="#">Legal</a></li>
+                                <li>
+                                    <a href="#">Privacy Policy</a>
+                                </li>
+                                <li><a href="#">Contact us</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-5 pt24 pb24">
+            <h5>Our shop</h5>
+            <p>An independent bookshop with a stationery counter: new fiction and non-fiction, children's books, notebooks, pens and bookmarks.</p>
+        </div>
+    <div class="col-lg-4 offset-lg-1 pt24 pb24">
+                            <h5>Connect with us</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="oi oi-filled oi-fw me-2" data-icon="chat_bubble"></i><a href="#">Contact us</a></li>
+                                <li><i class="oi oi-filled oi-fw me-2" data-icon="mail"></i><a href="mailto:info@yourcompany.example.com">info@yourcompany.example.com</a></li>
+                                <li><i class="oi oi-filled oi-fw me-2" data-icon="phone"></i><a href="tel:+1 555-555-5556"><span class="o_force_ltr">+1 555-555-5556</span></a></li>
+                            </ul>
+                            <div class="s_social_media text-start o_not_editable no_icon_color" data-snippet="s_social_media" data-name="Social Media" contenteditable="false">
+                                <h5 class="s_social_media_title d-none" contenteditable="true">Follow us</h5>
+                                <a href="#" class="s_social_media_facebook" target="_blank" aria-label="Facebook (Open in new tab)">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_facebook"></i>
+                                </a>
+                                <a href="#" class="s_social_media_twitter" target="_blank" aria-label="X (Open in new tab)">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_x"></i>
+                                </a>
+                                <a href="#" class="s_social_media_linkedin" target="_blank" aria-label="LinkedIn (Open in new tab)">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_linkedin"></i>
+                                </a>
+                                <a href="./" class="text-800" aria-label="Extra page">
+                                    <i class="oi rounded-circle shadow-sm o_editable_media" data-icon="home"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+                </footer>
+            </div>
+        
+        
+<div class="o-main-components-container"><div class="o-overlay-container"></div><div></div><div class="editor_notification_manager o_notification_manager o_upload_progress_toast"></div><div class="position-fixed w-100 h-100 top-0 end-0 pe-none" name="o_cart_notification_container"><div class="d-flex flex-column container align-items-end"></div></div><div class="o_notification_manager"></div></div>
+<script src="demo.js"></script>
+<aside id="algorid-demo-note" aria-label="About this demo" style="background:#0E0E0D;color:#E6E6E1;font:14px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;padding:14px 20px;text-align:center">Live demo of the <strong>Shelfmark</strong> theme for Odoo 20 by <a href="https://algorid.com/" style="color:inherit;text-decoration:underline;text-underline-offset:.2em">Algorid</a>. Books, prices and contact details are examples. <a href="https://algorid.com/theme/" style="color:inherit;text-decoration:underline;text-underline-offset:.2em">All Odoo themes</a> · <a href="https://apps.odoo.com/apps/themes/20.0/theme_shelfmark" style="color:inherit;text-decoration:underline;text-underline-offset:.2em" rel="noopener">Get Shelfmark on Odoo Apps</a></aside>
+</body>
+</html>

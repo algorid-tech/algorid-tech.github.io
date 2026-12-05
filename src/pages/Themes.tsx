@@ -71,6 +71,20 @@ const themes: Theme[] = [
     ],
     storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_kitbag",
   },
+  {
+    slug: "theme_shelfmark",
+    name: "Shelfmark",
+    tagline: "New books. Good paper.",
+    description:
+      "A theme for independent bookshops with a stationery counter. The site is printed like a small-press catalogue: blue and pink inks on newsprint, condensed headlines and typewriter labels, with a title and author search on the first screen.",
+    tags: ["Bookshop", "Stationery", "Books", "eCommerce"],
+    highlights: [
+      "Catalogue hero with title and author search and Browse books",
+      "Shelf boxes on a pink halftone band and books in white windows",
+      "Stationery counter, special orders, gift wrap FAQ and three palettes",
+    ],
+    storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_shelfmark",
+  },
 ];
 
 const ThemeCard = ({ theme }: { theme: Theme }) => {
@@ -138,7 +152,7 @@ const ThemeCard = ({ theme }: { theme: Theme }) => {
 const PAGE_URL = "https://algorid.com/theme/";
 const PAGE_TITLE = "Odoo 20 Website Themes | Algorid";
 const PAGE_DESCRIPTION =
-  "Odoo 20 website themes by Algorid for watch shops, florists, garden centres and sports shops. Standard Odoo blocks, editable in the website builder, each with a live demo.";
+  "Odoo 20 website themes by Algorid for watch shops, florists, garden centres, sports shops and bookshops. Standard Odoo blocks, editable in the website builder, each with a live demo.";
 
 // Head tags for this route. The prerender step snapshots them into the static HTML.
 const PAGE_HEAD: [string, string, string][] = [

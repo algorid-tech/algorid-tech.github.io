@@ -1,0 +1,3 @@
+Demo catalogue for the Shelfmark theme demo: book titles, authors, covers and notebooks are invented
+and drawn for this preview (not real books). Hero and stationery photos: CC0 1.0 via Wikimedia Commons,
+credited in the theme module (static/src/img/*.webp.json).
