@@ -55,8 +55,21 @@ const themes: Theme[] = [
       "Stake-tag product cards and categories on a black nursery tray",
       "Opening hours with a map, FAQ and three palettes",
     ],
-    // Empty until the Odoo Apps listing is live: the card shows "Coming soon".
-    storeUrl: "",
+    storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_potmark",
+  },
+  {
+    slug: "theme_kitbag",
+    name: "Kitbag",
+    tagline: "Gear for every court and pitch",
+    description:
+      "A theme for sports equipment and accessories shops. The homepage is a sports hall floor: maple boards crossed by painted court lines, one per sport, each leading to its gear, beside your product photo in a white court box.",
+    tags: ["Sports shop", "Sports equipment", "Multi-sport", "eCommerce"],
+    highlights: [
+      "Court-line hero with one link per sport and Shop all gear",
+      "Court-box product cards and categories on a blue court",
+      "Team orders block, sizing FAQ and three palettes",
+    ],
+    storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_kitbag",
   },
 ];
 
@@ -125,7 +138,7 @@ const ThemeCard = ({ theme }: { theme: Theme }) => {
 const PAGE_URL = "https://algorid.com/theme/";
 const PAGE_TITLE = "Odoo 20 Website Themes | Algorid";
 const PAGE_DESCRIPTION =
-  "Odoo 20 website themes by Algorid for watch shops, florists and garden centres. Standard Odoo blocks, editable in the website builder, each with a live demo.";
+  "Odoo 20 website themes by Algorid for watch shops, florists, garden centres and sports shops. Standard Odoo blocks, editable in the website builder, each with a live demo.";
 
 // Head tags for this route. The prerender step snapshots them into the static HTML.
 const PAGE_HEAD: [string, string, string][] = [
