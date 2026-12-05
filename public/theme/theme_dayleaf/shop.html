@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Shop page of the Dayleaf website theme for Odoo 20, shown with demo bouquets." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKnTApcb8.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKlDApcb8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKkzApcb8.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKnjApcb8.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKkDAp.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKnTApcb8.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKlDApcb8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKkzApcb8.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKnjApcb8.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6T-LCVXSLy9uPBwlATrORKkDAp.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOx6kigt.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOV6kigt.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOJ6kigt.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrO96kigt.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOF6kg.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOx6kigt.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOV6kigt.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOJ6kigt.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrO96kigt.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOF6kg.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOx6kigt.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOV6kigt.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOJ6kigt.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrO96kigt.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOF6kg.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOx6kigt.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOV6kigt.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOJ6kigt.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrO96kigt.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOF6kg.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSjJk5kkw.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSqJk5kkw.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fStJk5kkw.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSgJk5kkw.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSuJk4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSjJk5kkw.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSqJk5kkw.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fStJk5kkw.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSgJk5kkw.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSuJk4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSjJk5kkw.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSqJk5kkw.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fStJk5kkw.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSgJk5kkw.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSuJk4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSjJk5kkw.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSqJk5kkw.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fStJk5kkw.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSgJk5kkw.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSuJk4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsW408l6X.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWc08l6X.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWA08l6X.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsW008l6X.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWM08g.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsW408l6X.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWc08l6X.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWA08l6X.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsW008l6X.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWM08g.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsW408l6X.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWc08l6X.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWA08l6X.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsW008l6X.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sofia Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sofiasanssemicondensed/v8/46k9laPnUDrQoNsWDCGXXxYlujh5Wv0nwP4RwxURsWM08g.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<title>Shop | Dayleaf Theme for Odoo 20 | Live Demo | Algorid</title>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="assets/theme.css" rel="stylesheet"/>
+</head>
+<body class="o_id_2331 o_website_url_shop">
+<div id="wrapwrap">
+<a class="o_skip_to_content btn btn-primary rounded-0 visually-hidden-focusable position-absolute start-0" href="#wrap">Skip to Content</a>
+<header class="o_header_standard" data-anchor="true" data-extra-items-toggle-aria-label="Extra items button" data-name="Header" id="top" style=" ">
+<span id="o_fake_header_disclaimer"></span>
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light o_colored_level o_cc d-none d-lg-block" data-name="Navbar">
+<div class="o_main_nav container" id="o_main_nav">
+<a class="navbar-brand logo me-4" data-name="Navbar Logo" href="./">
+<span aria-label="Logo of My Website 2" role="img" title="My Website 2"><img alt="My Website 2" class="img img-fluid" height="40" loading="lazy" src="assets/website_logo.svg" width="95"/></span>
+</a>
+<ul class="nav navbar-nav top_menu me-auto" id="top_menu" role="menu">
+<li class="nav-item" role="presentation">
+<a class="nav-link" href="./" role="menuitem">
+<span>Home</span>
+</a>
+</li>
+<li class="nav-item" role="presentation">
+<a class="nav-link active" href="shop.html" aria-current="page" role="menuitem">
+<span>Shop</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav align-items-center gap-2 flex-shrink-0 justify-content-end ps-3">
+<li class="divider d-none"></li>
+<li class="o_wsale_my_cart">
+<a aria-label="eCommerce cart" class="o_navlink_background btn position-relative rounded-circle p-1 text-center text-reset" href="#">
+<div class="">
+<i class="oi oi-stack" data-icon="shopping_cart"></i>
+<sup class="my_cart_quantity badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+</div>
+</a>
+</li>
+<li class="o_wsale_my_wish d-none o_wsale_my_wish_hide_empty">
+<a class="o_navlink_background btn position-relative rounded-circle p-1 text-center text-reset" href="#">
+<div class="">
+<i class="oi oi-1x oi-filled oi-stack" data-icon="favorite"></i>
+<sup class="my_wish_quantity o_animate_blink badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+</div>
+</a>
+</li>
+<li class="">
+<form action="#" class="o_searchbar_form s_searchbar_input o_header_searchbar o_no_save" data-snippet="s_searchbar_input" method="get">
+<a class="o_search_btn o_navlink_background rounded-circle p-1 lh-1 text-reset btn o_not_editable" href="#" role="button" title="Search">
+<i class="oi-stack lh-lg oi" data-icon="search" role="img"></i>
+</a>
+<div class="o_search_input_group input-group d-none" data-force-modal-trigger="True" role="search">
+<input class="border-0 bg-light search-query form-control oe_search_box" data-limit="30" data-order-by="name asc" data-search-type="all" name="search" placeholder="Search..." type="search"/>
+<button aria-label="Search" class="btn btn-light oe_search_button" title="Search" type="submit">
+<span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" role="status" style="--spinner-border-width: 0.1em;">
+<span class="visually-hidden">Loading...</span>
+</span>
+<small class="o_search_found_results d-none">
+<span class="o_search_count">0</span> result(s)
+            </small>
+<i class="oi" data-icon="search"></i>
+</button>
+</div>
+<input class="o_search_order_by oe_unremovable" name="order" type="hidden" value="name asc"/>
+</form>
+</li>
+<li class="">
+<div class="s_text_block" data-name="Text">
+<a class="nav-link o_nav-link_secondary p-2" href="tel:+1 555-555-5556">
+<i class="oi oi-1x oi-fw oi-filled me-1" data-icon="phone"></i>
+<span class="o_force_ltr"><small>+1 555-555-5556</small></span>
+</a>
+</div>
+</li>
+<li class="o_no_autohide_item">
+<a class="o_nav_link_btn nav-link border px-3" href="#">Sign in</a>
+</li>
+</ul>
+</div>
+</nav>
+<nav aria-label="Mobile" class="navbar navbar-light o_colored_level o_cc o_header_mobile d-block d-lg-none" data-name="Navbar">
+<div class="o_main_nav container flex-wrap justify-content-between">
+<div class="d-flex flex-grow-1">
+<a class="navbar-brand logo" data-name="Navbar Logo" href="./">
+<span aria-label="Logo of My Website 2" role="img" title="My Website 2"><img alt="My Website 2" class="img img-fluid" height="40" loading="lazy" src="assets/website_logo.svg" width="95"/></span>
+</a>
+<ul class="o_header_mobile_buttons_wrap navbar-nav d-flex flex-row align-items-center gap-2 mb-0 ms-auto">
+<li class="divider d-none"></li>
+<li class="o_wsale_my_cart">
+<a aria-label="eCommerce cart" class="o_navlink_background_hover btn position-relative rounded-circle border-0 p-1 text-reset" href="#">
+<div class="">
+<i class="oi oi-stack" data-icon="shopping_cart"></i>
+<sup class="my_cart_quantity badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 rounded-pill d-none">0</sup>
+</div>
+</a>
+</li>
+<li class="o_wsale_my_wish d-none o_wsale_my_wish_hide_empty">
+<a class="o_navlink_background_hover btn position-relative rounded-circle border-0 p-1 text-reset" href="#">
+<div class="">
+<i class="oi oi-1x oi-filled oi-stack" data-icon="favorite"></i>
+<sup class="my_wish_quantity o_animate_blink badge bg-primary position-absolute top-0 end-0 mt-n1 me-n1 d-none">0</sup>
+</div>
+</a>
+</li></ul>
+</div>
+<button aria-controls="top_menu_collapse_mobile" aria-expanded="false" aria-label="Toggle navigation" class="nav-link btn p-2 o_not_editable" data-bs-target="#top_menu_collapse_mobile" data-bs-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="offcanvas offcanvas-end o_navbar_mobile" id="top_menu_collapse_mobile">
+<div class="offcanvas-header justify-content-end o_not_editable">
+<button aria-label="Close" class="nav-link btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body d-flex flex-column justify-content-between h-100 w-100 pt-0">
+<ul class="navbar-nav">
+<li class="">
+<form action="#" class="o_searchbar_form s_searchbar_input o_header_searchbar o_no_save mt-1" data-snippet="s_searchbar_input" method="get">
+<div class="mb-3 o_search_input_group input-group" data-force-modal-trigger="True" role="search">
+<input class="border-0 rounded-start-pill text-bg-light ps-3 search-query form-control oe_search_box" data-limit="30" data-order-by="name asc" data-search-type="all" name="search" placeholder="Search..." type="search"/>
+<button aria-label="Search" class="rounded-end-pill bg-o-color-3 pe-3 btn btn-light oe_search_button" title="Search" type="submit">
+<span class="o_search_spinner d-none spinner-border spinner-border-sm text-500" role="status" style="--spinner-border-width: 0.1em;">
+<span class="visually-hidden">Loading...</span>
+</span>
+<small class="o_search_found_results d-none">
+<span class="o_search_count">0</span> result(s)
+            </small>
+<i class="oi" data-icon="search"></i>
+</button>
+</div>
+<input class="o_search_order_by oe_unremovable" name="order" type="hidden" value="name asc"/>
+</form>
+</li>
+<li>
+<ul class="nav navbar-nav top_menu o_mega_menu_is_offcanvas mx-n3" role="menu">
+<li class="nav-item border-top px-0" role="presentation">
+<a class="nav-link p-3 text-wrap" href="./" role="menuitem">
+<span>Home</span>
+</a>
+</li>
+<li class="nav-item border-top border-bottom px-0" role="presentation">
+<a class="nav-link p-3 text-wrap active" href="shop.html" aria-current="page" role="menuitem">
+<span>Shop</span>
+</a>
+</li>
+</ul>
+</li>
+<li class="">
+<div class="s_text_block mt-2" data-name="Text">
+<a class="nav-link o_nav-link_secondary p-2" href="tel:+1 555-555-5556">
+<i class="oi oi-1x oi-fw oi-filled me-1" data-icon="phone"></i>
+<span class="o_force_ltr"><small>+1 555-555-5556</small></span>
+</a>
+</div>
+</li>
+</ul>
+<ul class="navbar-nav gap-2 mt-3 w-100">
+<li class="o_no_autohide_item">
+<a class="nav-link o_nav_link_btn w-100 border text-center" href="#">Sign in</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<main class="">
+<div class="o_wsale_products_page" id="wrap">
+<div class="oe_website_sale o_wsale_page_contained container o_wsale_has_filmstrip o_wsale_has_sidebar" id="o_wsale_container">
+<div class="row o_wsale_products_main_row flex-nowrap">
+<aside class="d-none d-lg-block position-sticky align-self-start col clearfix pt-2" id="products_grid_before">
+<div class="o_wsale_products_grid_before_rail ms-n2 px-lg-2 ps-2 overflow-y-scroll">
+<div class="products_attributes_filters">
+<div class="position-relative" id="wsale_products_attributes_collapse">
+<form action="#" class="js_attributes position-relative mb-2 wsale_accordion_collapsible accordion accordion-flush" method="get">
+<div class="accordion-item nav-item mb-1 rounded-0">
+<div class="accordion-header mb-0">
+<button aria-controls="o_products_attributes_1" class="accordion-button px-0 bg-transparent shadow-none collapsed" data-bs-target="#o_products_attributes_1" data-bs-toggle="collapse" type="button"><b>Colour</b></button>
+</div>
+<div class="accordion-collapse collapse" id="o_products_attributes_1"><div><div class="d-flex flex-wrap gap-2 mb-3"><label class="css_attribute_color cursor-pointer" style="background: #F4F1EA"><input class="cursor-pointer" name="attribute_value" title="White" type="checkbox" aria-label="White"/></label><label class="css_attribute_color cursor-pointer" style="background: #E8A2B4"><input class="cursor-pointer" name="attribute_value" title="Pink" type="checkbox" aria-label="Pink"/></label><label class="css_attribute_color cursor-pointer" style="background: #C3242B"><input class="cursor-pointer" name="attribute_value" title="Red" type="checkbox" aria-label="Red"/></label><label class="css_attribute_color cursor-pointer" style="background: #F2C230"><input class="cursor-pointer" name="attribute_value" title="Yellow" type="checkbox" aria-label="Yellow"/></label><label class="css_attribute_color cursor-pointer" style="background: #B79BD6"><input class="cursor-pointer" name="attribute_value" title="Lilac" type="checkbox" aria-label="Lilac"/></label></div></div></div>
+</div>
+<div class="accordion-item nav-item mb-1 rounded-0">
+<div class="accordion-header mb-0">
+<button aria-controls="o_products_attributes_2" class="accordion-button px-0 bg-transparent shadow-none collapsed" data-bs-target="#o_products_attributes_2" data-bs-toggle="collapse" type="button"><b>Occasion</b></button>
+</div>
+<div class="accordion-collapse collapse" id="o_products_attributes_2"><div><div class="flex-column mb-3"><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_2-0" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_2-0">Birthday</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_2-1" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_2-1">Thank you</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_2-2" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_2-2">Anniversary</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_2-3" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_2-3">Sympathy</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_2-4" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_2-4">Just because</label></div></div></div></div>
+</div>
+<div class="accordion-item nav-item mb-1 rounded-0">
+<div class="accordion-header mb-0">
+<button aria-controls="o_products_attributes_3" class="accordion-button px-0 bg-transparent shadow-none collapsed" data-bs-target="#o_products_attributes_3" data-bs-toggle="collapse" type="button"><b>Size</b></button>
+</div>
+<div class="accordion-collapse collapse" id="o_products_attributes_3"><div><div class="mb-3"><select class="form-select css_attribute_select" name="attribute_value" aria-label="Size"><option selected="true" value="">All size</option><option>Classic</option><option>Deluxe</option><option>Grand</option></select></div></div></div>
+</div>
+<div class="accordion-item nav-item mb-1 rounded-0">
+<div class="accordion-header mb-0">
+<button aria-controls="o_products_attributes_4" class="accordion-button px-0 bg-transparent shadow-none collapsed" data-bs-target="#o_products_attributes_4" data-bs-toggle="collapse" type="button"><b>Add a vase</b></button>
+</div>
+<div class="accordion-collapse collapse" id="o_products_attributes_4"><div><div class="flex-column mb-3"><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_4-0" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_4-0">No vase</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_4-1" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_4-1">Glass vase</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_products_attributes_4-2" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_products_attributes_4-2">Ceramic vase</label></div></div></div></div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</aside>
+<div class="col" id="products_grid">
+<header class="d-flex flex-column gap-2 pt-4 pb-3 o_wsale_products_header_is_shop o_wsale_products_header_show_category_description o_wsale_products_header_show_shop_title" id="o_wsale_products_header">
+<div class="o_wsale_shop_title"><h1 class="h4-fs">All bouquets</h1></div>
+<div class="o_wsale_filmstrip_container o_wsale_filmstrip_default d-flex align-items-stretch overflow-hidden" id="o_wsale_categories_filmstrip" role="navigation">
+<div class="o_wsale_filmstrip_wrapper position-relative overflow-auto z-1">
+<ul aria-label="Categories" class="o_wsale_filmstrip d-flex align-items-stretch mb-0 list-unstyled overflow-visible" role="menu"><li data-publish="on" role="presentation"><a aria-label="Bouquets" class="o_wsale_filmstrip_link d-block w-100 h-100 text-decoration-none" draggable="false" href="#" role="menuitem"><div class="o_wsale_filmstrip_item position-relative d-flex w-100 h-100"><div aria-label="Bouquets" class="o_wsale_filmstrip_image oe_img_bg o_bg_img_center rounded" role="img" style="background-image:url('assets/shop/category_01.webp')"></div> <span>Bouquets</span></div></a></li><li data-publish="on" role="presentation"><a aria-label="Roses" class="o_wsale_filmstrip_link d-block w-100 h-100 text-decoration-none" draggable="false" href="#" role="menuitem"><div class="o_wsale_filmstrip_item position-relative d-flex w-100 h-100"><div aria-label="Roses" class="o_wsale_filmstrip_image oe_img_bg o_bg_img_center rounded" role="img" style="background-image:url('assets/shop/category_02.webp')"></div> <span>Roses</span></div></a></li><li data-publish="on" role="presentation"><a aria-label="Tulips" class="o_wsale_filmstrip_link d-block w-100 h-100 text-decoration-none" draggable="false" href="#" role="menuitem"><div class="o_wsale_filmstrip_item position-relative d-flex w-100 h-100"><div aria-label="Tulips" class="o_wsale_filmstrip_image oe_img_bg o_bg_img_center rounded" role="img" style="background-image:url('assets/shop/category_03.webp')"></div> <span>Tulips</span></div></a></li><li data-publish="on" role="presentation"><a aria-label="Peonies" class="o_wsale_filmstrip_link d-block w-100 h-100 text-decoration-none" draggable="false" href="#" role="menuitem"><div class="o_wsale_filmstrip_item position-relative d-flex w-100 h-100"><div aria-label="Peonies" class="o_wsale_filmstrip_image oe_img_bg o_bg_img_center rounded" role="img" style="background-image:url('assets/shop/category_04.webp')"></div> <span>Peonies</span></div></a></li><li data-publish="on" role="presentation"><a aria-label="Plants" class="o_wsale_filmstrip_link d-block w-100 h-100 text-decoration-none" draggable="false" href="#" role="menuitem"><div class="o_wsale_filmstrip_item position-relative d-flex w-100 h-100"><div aria-label="Plants" class="o_wsale_filmstrip_image oe_img_bg o_bg_img_center rounded" role="img" style="background-image:url('assets/shop/category_05.webp')"></div> <span>Plants</span></div></a></li><li data-publish="on" role="presentation"><a aria-label="Dried flowers" class="o_wsale_filmstrip_link d-block w-100 h-100 text-decoration-none" draggable="false" href="#" role="menuitem"><div class="o_wsale_filmstrip_item position-relative d-flex w-100 h-100"><div aria-label="Dried flowers" class="o_wsale_filmstrip_image oe_img_bg o_bg_img_center rounded" role="img" style="background-image:url('assets/shop/category_06.webp')"></div> <span>Dried flowers</span></div></a></li></ul>
+</div>
+</div>
+<div class="products_header d-flex gap-1 gap-lg-2 gap-xl-3">
+<div class="o_wsale_products_header_inner d-flex justify-content-between w-100">
+<div class="o_wsale_products_header_search_form_container d-none d-sm-inline-block flex-grow-1 me-auto">
+<form action="#" class="o_searchbar_form s_searchbar_input o_wsale_products_searchbar_form flex-grow-1" method="get">
+<div class="o_search_input_group input-group" role="search">
+<input class="border-0 text-bg-light search-query form-control oe_search_box" name="search" placeholder="Search..." type="search" aria-label="Search products"/>
+<button aria-label="Search" class="btn-light btn btn-light oe_search_button" title="Search" type="submit">
+<small class="o_search_found_results d-none"><span class="o_search_count">12</span> result(s)</small>
+<i class="oi" data-icon="search"></i>
+</button>
+</div>
+</form>
+</div>
+<form action="#" class="o_searchbar_form s_searchbar_input" method="get">
+<a class="o_search_btn d-inline-block d-sm-none me-auto btn-light btn o_not_editable" href="#" role="button" title="Search">
+<i class="oi-stack lh-lg oi" data-icon="search" role="img"></i>
+</a>
+</form>
+<div class="o_wsale_products_header_dropdown_wrap d-flex gap-3">
+<div class="o_sortby_dropdown dropdown dropdown_sorty_by">
+<a class="dropdown-toggle btn px-2" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">
+<span class="d-md-none">Sort By</span>
+<small class="d-none d-md-inline opacity-75">Sort By:</small>
+<span class="d-none d-md-inline"><span>Featured</span></span>
+</a>
+<div class="dropdown-menu dropdown-menu-end" role="menu"><a class="dropdown-item active" href="#" rel="noindex,nofollow" role="menuitem"><span>Featured</span></a><a class="dropdown-item" href="#" rel="noindex,nofollow" role="menuitem"><span>Newest Arrivals</span></a><a class="dropdown-item" href="#" rel="noindex,nofollow" role="menuitem"><span>Name (A-Z)</span></a><a class="dropdown-item" href="#" rel="noindex,nofollow" role="menuitem"><span>Price - Low to High</span></a><a class="dropdown-item" href="#" rel="noindex,nofollow" role="menuitem"><span>Price - High to Low</span></a></div>
+</div>
+<button class="btn btn-light position-relative d-lg-none text-nowrap" data-bs-target="#o_wsale_offcanvas" data-bs-toggle="offcanvas" title="Filters" type="button"><i class="oi" data-icon="tune" role="img"></i> <small class="ms-1">Filters</small></button>
+</div>
+</div>
+</div>
+</header>
+<div class="o_wsale_products_grid_table_wrapper">
+<section class="o_wsale_products_grid_table grid o_wsale_products_grid_table_md o_wsale_products_opt_layout_catalog o_wsale_products_opt_design_thumbs o_wsale_products_opt_name_color_regular o_wsale_products_opt_rounded_2 o_wsale_products_opt_thumb_cover o_wsale_products_opt_img_hover_zoom_out_light o_wsale_products_opt_has_cta o_wsale_products_opt_actions_onhover o_wsale_products_opt_has_wishlist o_wsale_products_opt_wishlist_fixed o_wsale_products_opt_has_description o_wsale_products_opt_actions_subtle o_wsale_products_opt_cc1" data-name="Grid" id="o_wsale_products_grid" style="--o-wsale-ppr: 3; --o-wsale-ppg: 21; --o-wsale-products-grid-gap: 16px;">
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="White Morning" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="White Morning">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="White Morning" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="eager" src="assets/shop/product_01.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>White Morning</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">White roses and hydrangea, wrapped in kraft paper</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">68.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Pink Promise" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Pink Promise">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Pink Promise" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="eager" src="assets/shop/product_02.webp" width="720"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #FFFFFF; background-color:#1F5E45">New!</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Pink Promise</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Pink roses, spray roses and waxflower in tissue wrap</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">74.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Late Summer Garden" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Late Summer Garden">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Late Summer Garden" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="eager" src="assets/shop/product_03.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Late Summer Garden</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Sunflowers, hydrangea and garden roses, florist&#x27;s choice</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">82.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Red Tulip Bundle" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Red Tulip Bundle">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Red Tulip Bundle" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_04.webp" width="720"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #FFFFFF; background-color:#1F5E45">In season</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Red Tulip Bundle</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Twenty red tulips, kraft wrap and twine</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">45.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Lilac Hour" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Lilac Hour">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Lilac Hour" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_05.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Lilac Hour</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Lisianthus, stock and spray roses in lilac paper</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">64.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Winter Berry" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Winter Berry">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Winter Berry" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_06.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Winter Berry</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Red roses, hypericum berries and pine, hand-tied</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">78.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Strawberries and Cream" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Strawberries and Cream">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Strawberries and Cream" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_07.webp" width="720"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #FFFFFF; background-color:#D62828">Sale</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Strawberries and Cream</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Red and pale pink roses, two dozen stems</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">96.00</span></span> <del aria-label="Original price" class="text-muted me-1 mb-0" style="white-space: nowrap;"><small>$ <span class="oe_currency_value">110.00</span></small></del></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Snow Tulips" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Snow Tulips">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Snow Tulips" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_08.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Snow Tulips</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">White tulips in a soft paper cone</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">48.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Sunny Side" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Sunny Side">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Sunny Side" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_09.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Sunny Side</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">A hand-tied bunch of sunflowers and greenery</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">42.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Peony Parcel" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Peony Parcel">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Peony Parcel" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_10.webp" width="720"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #FFFFFF; background-color:#1F5E45">In season</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Peony Parcel</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">White peonies and roses, kraft wrap, seasonal</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">88.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Phalaenopsis Orchid" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Phalaenopsis Orchid">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Phalaenopsis Orchid" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_11.webp" width="720"/></span>
+<span class="o_ribbons z-1"></span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Phalaenopsis Orchid</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Pale pink phalaenopsis in a clear grower&#x27;s pot</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">56.00</span></span></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="oe_product g-col-6 g-col-md-4 g-col-lg-4" data-name="Product" style="--o-wsale-products-grid-product-col-height: 1;">
+<div class="o_wsale_product_grid_wrapper position-relative h-100 o_wsale_product_grid_wrapper_1_1">
+<article aria-label="Apricot Vase" class="oe_product_cart h-100 d-flex" data-publish="on">
+<div class="oe_product_image position-relative flex-grow-0 overflow-hidden">
+<a class="oe_product_image_link position-relative" href="#" title="Apricot Vase">
+<span class="oe_product_image_img_wrapper oe_product_image_img_wrapper_primary d-flex h-100 justify-content-center align-items-center"><img alt="Apricot Vase" class="img img-fluid oe_product_image_img h-100 w-100" height="720" loading="lazy" src="assets/shop/product_12.webp" width="720"/></span>
+<span class="o_ribbons o_wsale_ribbon o_left z-1" style="color: #FFFFFF; background-color:#D62828">Sale</span>
+</a>
+</div>
+<div class="o_wsale_product_information flex-grow-1 flex-shrink-1">
+<div class="o_wsale_product_info_attributes_wrapper">
+<div class="o_wsale_product_information_text">
+<h6 class="o_wsale_products_item_title text-break"><a class="text-decoration-none" href="#"><span>Apricot Vase</span></a></h6>
+<div class="oe_subdescription_wrapper"><div class="oe_subdescription text-muted small"><div dir="auto">Peach garden roses and seasonal stems in a glass vase</div></div></div>
+</div>
+</div>
+<div class="o_wsale_product_sub justify-content-between gap-2">
+<div aria-label="Price information" class="product_price"><span aria-label="Sale price" class="mb-0 fw-bold">$ <span class="oe_currency_value">92.00</span></span> <del aria-label="Original price" class="text-muted me-1 mb-0" style="white-space: nowrap;"><small>$ <span class="oe_currency_value">105.00</span></small></del></div>
+<div class="o_wsale_product_btn">
+<div class="o_wsale_product_action_row">
+<button aria-label="Add to cart" class="o_wsale_product_btn_primary btn btn-primary" name="add_to_cart" title="Add to cart" type="button"><i class="oi oi-fw o_not-animable" data-icon="shopping_cart" role="presentation"></i> <span class="o_label small ms-1">Add to Cart</span></button>
+</div>
+<button class="btn o_add_wishlist" title="Add to wishlist" type="button"><span class="oi o_not-animable" data-icon="favorite" role="presentation"></span><span class="o_label small ms-2">Add to wishlist</span></button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+</div>
+<div class="products_pager d-flex justify-content-center py-5 pb-4" id="o_wsale_pager">
+<ul class="pagination m-0">
+<li class="page-item disabled"><a class="page-link" aria-disabled="true"><span aria-label="Previous" class="oi" data-icon="chevron_backward" role="img" title="Previous"></span></a></li>
+<li class="page-item active"><a class="page-link" href="#" aria-current="page">1</a></li>
+<li class="page-item"><a class="page-link" href="#">2</a></li>
+<li class="page-item"><a class="page-link" href="#"><span aria-label="Next" class="oi" data-icon="chevron_forward" role="img" title="Next"></span></a></li>
+</ul>
+</div>
+</div>
+</div>
+<aside aria-hidden="true" class="o_website_offcanvas offcanvas offcanvas-end p-0" id="o_wsale_offcanvas">
+<div class="offcanvas-header justify-content-end">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="accordion accordion-flush flex-grow-1 overflow-auto" id="o_wsale_offcanvas_content">
+<form action="#" class="js_attributes accordion accordion-flush d-flex flex-column border-bottom wsale_accordion_collapsible" method="get">
+<div class="accordion-item border-top-0"><h2 class="accordion-header mb-0">
+<button aria-controls="o_wsale_offcanvas_attribute_1" class="o_wsale_offcanvas_title accordion-button px-4 bg-transparent shadow-none collapsed" data-bs-target="#o_wsale_offcanvas_attribute_1" data-bs-toggle="collapse" type="button"><b>Colour</b></button></h2>
+<div class="accordion-collapse collapse" id="o_wsale_offcanvas_attribute_1"><div class="accordion-body pt-0"><div class="d-flex flex-wrap gap-2 pt-2 pb-3"><label class="css_attribute_color cursor-pointer" style="background: #F4F1EA"><input class="cursor-pointer" name="attribute_value" title="White" type="checkbox" aria-label="White"/></label><label class="css_attribute_color cursor-pointer" style="background: #E8A2B4"><input class="cursor-pointer" name="attribute_value" title="Pink" type="checkbox" aria-label="Pink"/></label><label class="css_attribute_color cursor-pointer" style="background: #C3242B"><input class="cursor-pointer" name="attribute_value" title="Red" type="checkbox" aria-label="Red"/></label><label class="css_attribute_color cursor-pointer" style="background: #F2C230"><input class="cursor-pointer" name="attribute_value" title="Yellow" type="checkbox" aria-label="Yellow"/></label><label class="css_attribute_color cursor-pointer" style="background: #B79BD6"><input class="cursor-pointer" name="attribute_value" title="Lilac" type="checkbox" aria-label="Lilac"/></label></div></div></div>
+</div>
+<div class="accordion-item border-top-0"><h2 class="accordion-header mb-0">
+<button aria-controls="o_wsale_offcanvas_attribute_2" class="o_wsale_offcanvas_title accordion-button px-4 bg-transparent shadow-none collapsed" data-bs-target="#o_wsale_offcanvas_attribute_2" data-bs-toggle="collapse" type="button"><b>Occasion</b></button></h2>
+<div class="accordion-collapse collapse" id="o_wsale_offcanvas_attribute_2"><div class="accordion-body pt-0"><div class="flex-column my-2"><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_2-0" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_2-0">Birthday</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_2-1" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_2-1">Thank you</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_2-2" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_2-2">Anniversary</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_2-3" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_2-3">Sympathy</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_2-4" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_2-4">Just because</label></div></div></div></div>
+</div>
+<div class="accordion-item border-top-0"><h2 class="accordion-header mb-0">
+<button aria-controls="o_wsale_offcanvas_attribute_3" class="o_wsale_offcanvas_title accordion-button px-4 bg-transparent shadow-none collapsed" data-bs-target="#o_wsale_offcanvas_attribute_3" data-bs-toggle="collapse" type="button"><b>Size</b></button></h2>
+<div class="accordion-collapse collapse" id="o_wsale_offcanvas_attribute_3"><div class="accordion-body pt-0"><div class="my-2"><select class="form-select css_attribute_select" name="attribute_value" aria-label="Size"><option selected="true" value="">All size</option><option>Classic</option><option>Deluxe</option><option>Grand</option></select></div></div></div>
+</div>
+<div class="accordion-item border-top-0"><h2 class="accordion-header mb-0">
+<button aria-controls="o_wsale_offcanvas_attribute_4" class="o_wsale_offcanvas_title accordion-button px-4 bg-transparent shadow-none collapsed" data-bs-target="#o_wsale_offcanvas_attribute_4" data-bs-toggle="collapse" type="button"><b>Add a vase</b></button></h2>
+<div class="accordion-collapse collapse" id="o_wsale_offcanvas_attribute_4"><div class="accordion-body pt-0"><div class="flex-column my-2"><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_4-0" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_4-0">No vase</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_4-1" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_4-1">Glass vase</label></div><div class="form-check mb-1"><input class="form-check-input" id="o_wsale_offcanvas_attribute_4-2" name="attribute_value" type="checkbox"/><label class="form-check-label fw-normal" for="o_wsale_offcanvas_attribute_4-2">Ceramic vase</label></div></div></div></div>
+</div>
+</form>
+</div>
+<div class="d-flex flex-column gap-2 p-3">
+<button class="btn btn-primary w-100" data-bs-dismiss="offcanvas" type="button">Apply Filters</button>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="o_footer o_colored_level o_cc" data-anchor="true" data-name="Footer" id="bottom">
+<div class="oe_structure oe_structure_solo border text-break" id="footer" style="--box-border-left-width: 0px; --box-border-right-width: 0px;">
+<section class="s_text_block pt40 pb16" data-name="Container" data-snippet="s_text_block">
+<div class="container">
+<div class="row">
+<div class="col-lg-2 pt24 pb24">
+<h5>Useful Links</h5>
+<ul class="list-unstyled">
+<li><a href="#">Home</a></li>
+<li><a href="#">About us</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Legal</a></li>
+<li><a href="#">Contact us</a></li>
+</ul>
+</div>
+<div class="col-lg-5 pt24 pb24">
+<h5>About us</h5>
+<p>We are a team of passionate people whose goal is to improve everyone's life through disruptive products. We build great products to solve your business problems.
+                            <br/><br/>Our products are designed for small to medium size companies willing to optimize their performance.</p>
+</div>
+<div class="col-lg-4 offset-lg-1 pt24 pb24">
+<h5>Connect with us</h5>
+<ul class="list-unstyled">
+<li><i class="oi oi-filled oi-fw me-2" data-icon="chat_bubble"></i><a href="#">Contact us</a></li>
+<li><i class="oi oi-filled oi-fw me-2" data-icon="mail"></i><a href="mailto:info@yourcompany.example.com">info@yourcompany.example.com</a></li>
+<li><i class="oi oi-filled oi-fw me-2" data-icon="phone"></i><a href="tel:+1 555-555-5556"><span class="o_force_ltr">+1 555-555-5556</span></a></li>
+</ul>
+<div class="s_social_media text-start o_not_editable" contenteditable="false" data-name="Social Media" data-snippet="s_social_media">
+<h5 class="s_social_media_title d-none" contenteditable="true">Follow us</h5>
+<a aria-label="Facebook" class="s_social_media_facebook" href="#" target="_blank">
+<i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_facebook"></i>
+</a>
+<a aria-label="X" class="s_social_media_twitter" href="#" target="_blank">
+<i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_x"></i>
+</a>
+<a aria-label="LinkedIn" class="s_social_media_linkedin" href="#" target="_blank">
+<i class="oi rounded-circle shadow-sm o_editable_media" data-icon="oi_linkedin"></i>
+</a>
+<a aria-label="Extra page" class="text-800" href="#">
+<i class="oi rounded-circle shadow-sm o_editable_media" data-icon="home"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</footer>
+</div>
+<script src="demo.js" defer></script>
+</body>
+</html>

@@ -44,7 +44,7 @@ const themes: Theme[] = [
       "Perforated product cards and calendar-style prices",
       "Three palettes: Weekday, Holiday and Almanac",
     ],
-    storeUrl: "",
+    storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_dayleaf",
   },
 ];
 

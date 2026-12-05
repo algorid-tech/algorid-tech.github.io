@@ -72,6 +72,41 @@
         }
     });
 
+    // Shop sort menu (data-bs-toggle="dropdown").
+    function closeDropdowns(except) {
+        document.querySelectorAll(".dropdown-menu.show").forEach(function (menu) {
+            if (menu !== except) {
+                menu.classList.remove("show");
+                var toggle = menu.parentElement.querySelector('[data-bs-toggle="dropdown"]');
+                if (toggle) {
+                    toggle.setAttribute("aria-expanded", "false");
+                }
+            }
+        });
+    }
+    document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(function (toggle) {
+        toggle.addEventListener("click", function (event) {
+            event.preventDefault();
+            event.stopPropagation();
+            var menu = toggle.parentElement.querySelector(".dropdown-menu");
+            if (!menu) {
+                return;
+            }
+            closeDropdowns(menu);
+            var open = menu.classList.toggle("show");
+            menu.style.cssText = open ? "position: absolute; inset: 100% 0 auto auto; margin-top: .25rem;" : "";
+            toggle.setAttribute("aria-expanded", String(open));
+        });
+    });
+    document.addEventListener("click", function () {
+        closeDropdowns(null);
+    });
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeDropdowns(null);
+        }
+    });
+
     // Demo links lead nowhere: keep the page from jumping to the top.
     document.querySelectorAll('a[href="#"]').forEach(function (link) {
         link.addEventListener("click", function (event) {
