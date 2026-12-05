@@ -133,11 +133,11 @@ const PAGE_HEAD: [string, string, string][] = [
   ["property", "og:url", PAGE_URL],
   ["property", "og:title", PAGE_TITLE],
   ["property", "og:description", PAGE_DESCRIPTION],
-  ["property", "og:image", "https://algorid.com/theme/theme_nebula/cover.webp"],
+  ["property", "og:image", "https://algorid.com/theme/theme_nebula/og.jpg"],
   ["name", "twitter:url", PAGE_URL],
   ["name", "twitter:title", PAGE_TITLE],
   ["name", "twitter:description", PAGE_DESCRIPTION],
-  ["name", "twitter:image", "https://algorid.com/theme/theme_nebula/cover.webp"],
+  ["name", "twitter:image", "https://algorid.com/theme/theme_nebula/og.jpg"],
 ];
 
 const themesJsonLd = () => ({
