@@ -150,9 +150,9 @@ const ThemeCard = ({ theme }: { theme: Theme }) => {
 };
 
 const PAGE_URL = "https://algorid.com/theme/";
-const PAGE_TITLE = "Odoo 20 Website Themes | Algorid";
+const PAGE_TITLE = "Odoo Website Themes | Algorid";
 const PAGE_DESCRIPTION =
-  "Odoo 20 website themes by Algorid for watch shops, florists, garden centres, sports shops and bookshops. Standard Odoo blocks, editable in the website builder, each with a live demo.";
+  "Odoo website themes by Algorid for watch shops, florists, garden centres, sports shops and bookshops. Standard Odoo blocks, editable in the website builder, each with a live demo.";
 
 // Head tags for this route. The prerender step snapshots them into the static HTML.
 const PAGE_HEAD: [string, string, string][] = [
@@ -187,7 +187,7 @@ const themesJsonLd = () => ({
         "@type": "ListItem",
         position: index + 1,
         url: `https://algorid.com/theme/${theme.slug}/`,
-        name: `${theme.name} Theme for Odoo 20`,
+        name: `${theme.name} Theme for Odoo`,
       })),
     },
     {
@@ -242,7 +242,7 @@ const Themes = () => {
 
           <header className="mb-12 max-w-3xl">
             <p className="text-primary font-semibold text-sm uppercase tracking-wider mb-2">
-              Odoo 20 · Community and Enterprise
+              Odoo Community and Enterprise
             </p>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
               Website themes for <span className="gradient-text">Odoo</span>
