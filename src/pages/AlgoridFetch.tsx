@@ -240,6 +240,13 @@ const AlgoridFetch = () => {
               <li>The extension gets access only after you click Allow in the app.</li>
               <li>Only download content you have the right to download. Algorid Fetch does not bypass DRM or copy protection.</li>
             </ul>
+            <p className="mt-4">
+              Read the full{" "}
+              <a href="/algorid-fetch/privacy-policy" className="text-primary underline underline-offset-4">
+                privacy policy
+              </a>
+              .
+            </p>
             <p className="mt-12 pt-6 border-t border-border text-sm text-muted-foreground">
               Questions or problems:{" "}
               <a href="mailto:contact@algorid.com" className="text-primary underline underline-offset-4">

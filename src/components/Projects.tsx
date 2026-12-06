@@ -78,7 +78,10 @@ const projects: Project[] = [
       "Catches browser downloads and saves videos with a quality picker",
       "Queue, speed limit and a terminal command for servers",
     ],
-    links: [{ label: "Download Algorid Fetch", href: "/algorid-fetch", primary: true }],
+    links: [
+      { label: "Download Algorid Fetch", href: "/algorid-fetch", primary: true },
+      { label: "Privacy Policy", href: "/algorid-fetch/privacy-policy" },
+    ],
     mockup: "fetch",
   },
 ];

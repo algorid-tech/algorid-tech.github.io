@@ -13,6 +13,8 @@ const ROUTES = [
   "/algorid-capture/privacy-policy",
   "/algorid-capture/privacy-policy.html",
   "/algorid-fetch",
+  "/algorid-fetch/privacy-policy",
+  "/algorid-fetch/privacy-policy.html",
   "/theme",
   "/",
 ]; // add more routes here as the site grows
