@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://algorid.com/theme/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -81,6 +81,18 @@
   <url>
     <loc>https://algorid.com/theme/theme_shelfmark/shop.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://algorid.com/theme/theme_dosewell/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://algorid.com/theme/theme_dosewell/shop.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

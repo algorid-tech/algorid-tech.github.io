@@ -85,6 +85,20 @@ const themes: Theme[] = [
     ],
     storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_shelfmark",
   },
+  {
+    slug: "theme_dosewell",
+    name: "Dosewell",
+    tagline: "Medicines, explained before you buy.",
+    description:
+      "A theme for community pharmacies selling over-the-counter medicines online. The homepage opens like a patient information leaflet: one green ink on thin paper, fold creases between panels and numbered sections, with product search, shop by need and the prescription steps on the first screen.",
+    tags: ["Pharmacy", "Chemist", "Medicines", "eCommerce"],
+    highlights: [
+      "Leaflet hero with ingredient search, needs list and Send a prescription",
+      "Ruled product rows with strength and pack size, and shop by need",
+      "Ask a pharmacist note, prescriptions FAQ and three palettes",
+    ],
+    storeUrl: "https://apps.odoo.com/apps/themes/20.0/theme_dosewell",
+  },
 ];
 
 const ThemeCard = ({ theme }: { theme: Theme }) => {
@@ -152,7 +166,7 @@ const ThemeCard = ({ theme }: { theme: Theme }) => {
 const PAGE_URL = "https://algorid.com/theme/";
 const PAGE_TITLE = "Odoo Website Themes | Algorid";
 const PAGE_DESCRIPTION =
-  "Odoo website themes by Algorid for watch shops, florists, garden centres, sports shops and bookshops. Standard Odoo blocks, editable in the website builder, each with a live demo.";
+  "Odoo website themes by Algorid for watch shops, florists, garden centres, sports shops, bookshops and pharmacies. Standard Odoo blocks, editable in the website builder, each with a live demo.";
 
 // Head tags for this route. The prerender step snapshots them into the static HTML.
 const PAGE_HEAD: [string, string, string][] = [
