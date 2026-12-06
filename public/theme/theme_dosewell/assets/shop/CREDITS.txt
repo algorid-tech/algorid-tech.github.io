@@ -1,0 +1,3 @@
+Demo catalogue for the Dosewell theme demo: every medicine pack is invented and drawn for this preview
+(no real brands or products). Hero photo: "Pharmacy in Tokyo.jpg" by Syced, CC0 1.0 via Wikimedia
+Commons, credited in the theme module (static/src/img/dosewell_dispensary.webp.json).
